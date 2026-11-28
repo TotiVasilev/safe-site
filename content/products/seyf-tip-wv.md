@@ -6,8 +6,8 @@ subcategory: svobodnostoyashti
 order: 40
 cardLabel: Степен V по БДС EN 1143-1
 catalogDescription: |-
-  Комбинация от два вертикални сейфа тип B с V степен на съпротивление.
-  Отговаря на наредба на БНБ №8121з-444 за сейфове.
+  Комбинация от два вертикални Сейфа Тип B със степен V на съпротивление.
+  Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
 descriptionBlocks:
   - kind: paragraph
     title: Описание
@@ -20,11 +20,11 @@ descriptionBlocks:
   - kind: certification
     title: Сертификация и съотвествие
     text: >-
-      Сейфът притежава сертификат за V степен на съпротивление по БДС ЕN
+      Сейфът притежава сертификат за степен V на съпротивление по БДС ЕN
       1143-1. 
 
 
-      Отговаря на наредба на БНБ №8121з-444 за сейфове.
+      Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
 models:
   - name: WV1200
     height: "1200"
@@ -52,12 +52,12 @@ models:
     weight: "1030"
 slug: seyf-tip-wv
 attachments:
-  - phrase: V степен на съпротивление
+  - phrase: степен V на съпротивление
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
-  - phrase: V степен на съпротивление по БДС ЕN 1143-1
+  - phrase: степен V на съпротивление по БДС ЕN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
   - file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
-    phrase: БНБ №8121з-444
+    phrase: БНБ № 8121з-444
 image: /products/uploads/main-tipwv.png
 images:
   - /products/uploads/new-tipwv.png
