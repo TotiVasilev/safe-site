@@ -19,7 +19,7 @@ descriptionBlocks:
         според изискванията на клиента.
     title: Възможности за конфигурация
   - kind: certification
-    text: Отговаря на наредба на БНБ за сейфове.
+    text: Отговаря на наредбата на БНБ за сейфове.
     title: Сертификация и съответствие
 image: /products/uploads/domashen-seyf.png
 images:
