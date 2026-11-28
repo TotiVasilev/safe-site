@@ -22,12 +22,12 @@ descriptionBlocks:
   - kind: certification
     title: Сертификация и съответствие
     text: |-
-      Панел T съответсва на БДС EN 1143-1 за II клас на устойчивост.
-      Панел E съответсва на БДС EN 1143-1 за V клас на устойчивост. 
-      Панел S съответсва на БДС EN 1143-1 за VI клас на устойчивост.
-      Панел S II съответсва на БДС EN 1143-1 за IX клас на устойчивост.
+      Панел T съответства на БДС EN 1143-1 за клас II на устойчивост.
+      Панел E съответства на БДС EN 1143-1 за клас V на устойчивост. 
+      Панел S съответства на БДС EN 1143-1 за клас VI на устойчивост.
+      Панел S II съответства на БДС EN 1143-1 за клас IX на устойчивост.
 
-      Отговаря на наредба на БНБ за трезорни помещения.
+      Отговаря на наредбата на БНБ за трезорни помещения.
 models:
   - name: Тип T
     depth: "50"
@@ -41,13 +41,13 @@ models:
     resistance: IX
 slug: trezorni-paneli
 attachments:
-  - phrase: БДС EN 1143-1 за V клас на устойчивост
+  - phrase: БДС EN 1143-1 за клас V на устойчивост
     file: /products/uploads/î«ñπ½¡¿-»á¡ñ½¿-e-chb.png
-  - phrase: БДС EN 1143-1 за VI клас на устойчивост
+  - phrase: БДС EN 1143-1 за клас VI на устойчивост
     file: /products/uploads/î«ñπ½¡«-γαñº«α¡«-»«¼ñθñ¡¿ñ-γ¿»-s.png
-  - phrase: БДС EN 1143-1 за IX клас на устойчивост
+  - phrase: БДС EN 1143-1 за клас IX на устойчивост
     file: /products/uploads/î«ñπ½¡«-γαñº«α¡«-»«¼ñθñ¡¿ñ-γ¿»-s-ii.png
-  - phrase: наредба на БНБ
+  - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
 image: /products/uploads/main-trezorni-paneli.png
 modelDrawing: /products/uploads/fixed-trezorni-paneli-skica.png
