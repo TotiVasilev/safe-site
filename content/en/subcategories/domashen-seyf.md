@@ -1,5 +1,5 @@
 ---
-title: Home safe
+title: "Home Safes"
 category: seyfove
 order: 20
 ---

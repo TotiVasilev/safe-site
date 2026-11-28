@@ -1,34 +1,12 @@
 ---
-title: Type ED
+title: "Type ED"
 urlSlug: tip-ed
 category: seyfove
 subcategory: ednokrilni-trezorni-seyfove
 order: 10
-cardLabel: EN 1143-1 Class V
-catalogDescription: |-
-  One-wing safe-deposit box category V for small bank offices.
-  It complies with BNB Regulation №8121z-444 for safes.
-descriptionBlocks:
-  - kind: intro
-    text: The safe is designed for small bank offices where there are no special
-      rooms equipped as a civil vault.
-    title: Description
-  - kind: paragraph
-    title: Deposit system
-    text: "In the safe are installed modular safe deposit boxes with unlocking mode "
-  - kind: features
-    title: Lock
-    items:
-      - The outer door shall be fitted with a minimum of two locks of class In
-        on EN 1300.
-  - kind: certification
-    title: Certification and compliance
-    text: >-
-      The safe holds a V degree of resistance certificate within the meaning of
-      EN 1143-1.
-
-
-      It complies with BNB Regulation №8121z-444 for safes.
+cardLabel: "Resistance Grade V – EN 1143-1"
+catalogDescription: "Grade V single-door safe for small bank branches.\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"The safe is designed for small bank branches without dedicated vault rooms."},{"kind":"paragraph","title":"Deposit system","text":"The safe contains modular safe deposit boxes with a locking mode that requires bank authorisation for a single unlocking and locking operation by the customer."},{"kind":"features","title":"Locking","items":["The outer door is fitted with at least two Class B locks in accordance with EN 1300."]},{"kind":"certification","title":"Certification and compliance","text":"The safe is certified to resistance grade V under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."}]
 models:
   - name: ED1
     height: "1900"
@@ -47,24 +25,10 @@ models:
     innerDepth: "426"
     weight: "1600"
 slug: tip-ed
-attachments:
-  - phrase: "category V "
-    file: /products/uploads/safe-type-b.png
-  - phrase: V degree of resistance certificate within the meaning of EN 1143-1
-    file: /products/uploads/safe-type-b.png
-  - file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
-    phrase: BNB Regulation №8121z-444
+attachments: [{"phrase":"resistance grade V under EN 1143-1","file":"/products/uploads/æñ⌐σ-γ¿»-é.png"},{"phrase":"BNB Regulation No. 8121z-444","file":"https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13"}]
 image: /products/uploads/typ-ed-3-.png
 images:
   - /products/uploads/typ-ed-2-.png
 modelDrawing: /products/uploads/fixed-typ-ed-skica.png
-description: >-
-  The safe is designed for small bank offices where there are no special rooms
-  equipped as a civil vault. The safety deposit box holds a V degree of
-  resistance certificate within the meaning of EN 1143-1 in which modular safety
-  deposit boxes with unlocking mode are installed. The outer door shall be
-  fitted with a minimum of two locks of class In on EN 1300.
-
-
-  It complies with BNB Regulation No 8121z-444 for safes.
+description: "The safe is designed for small bank branches without dedicated vault rooms.\n\nThe safe contains modular safe deposit boxes with a locking mode that requires bank authorisation for a single unlocking and locking operation by the customer.\n\nThe outer door is fitted with at least two Class B locks in accordance with EN 1300.\n\nThe safe is certified to resistance grade V under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
 ---

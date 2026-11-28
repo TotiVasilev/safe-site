@@ -1,5 +1,5 @@
 ---
-title: Single-wing vault safes
+title: "Single-Door Vault Safes"
 category: seyfove
 order: 40
 ---

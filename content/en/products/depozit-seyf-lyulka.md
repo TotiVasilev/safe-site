@@ -1,29 +1,12 @@
 ---
-title: Deposit Safe Type Cradle
+title: "Cradle-Type Deposit Safe"
 urlSlug: depozit-seyf-lyulka
 category: seyfove
 subcategory: depozitni-seyfove
 order: 10
-catalogDescription: For depositing money and documents in the off-time, in the absence of a specially equipped room for a
-  night vault.
-description: '  '
-descriptionBlocks:
-- kind: paragraph
-  title: Description
-  text: 'The construction is designed for depositing money and documents in the bank''s worktime, in the absence of a specially
-    equipped room for a night vault, without the client entering the bank.
-
-
-    The deposit door is complete with the standard execution with 10 client keys.'
-- kind: features
-  title: Configuration options
-  text: ''
-  items:
-  - Colors, position dimensions, number of locks, keys, types of protection, and other individual customer requirements outside
-    those are agreed further.
-- kind: certification
-  title: Certification and compliance
-  text: The door of the safe shall be equipped with a standard performance with two Class B locks according to EN 1300.
+catalogDescription: "Designed for depositing cash and documents outside banking hours where no dedicated night depository room is available."
+description: "The safe is designed for depositing cash and documents outside banking hours where no dedicated night depository room is available, without requiring the customer to enter the bank premises.\n\nThe deposit door is supplied as standard with ten customer keys.\n\nColours, overall dimensions, the number of locks and keys, security features and other specific customer requirements can be agreed individually.\n\nThe safe door is fitted as standard with two Class B locks in accordance with EN 1300."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"The safe is designed for depositing cash and documents outside banking hours where no dedicated night depository room is available, without requiring the customer to enter the bank premises.\n\nThe deposit door is supplied as standard with ten customer keys."},{"kind":"features","title":"Configuration options","items":["Colours, overall dimensions, the number of locks and keys, security features and other specific customer requirements can be agreed individually."]},{"kind":"certification","title":"Certification and compliance","text":"The safe door is fitted as standard with two Class B locks in accordance with EN 1300."}]
 models:
 - name: L-1
   height: '1700'

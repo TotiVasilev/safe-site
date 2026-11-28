@@ -1,28 +1,12 @@
 ---
-title: Safe Type B
+title: "Type B Safe"
 urlSlug: seyf-tip-b
 category: seyfove
 subcategory: svobodnostoyashti
 order: 20
-cardLabel: EN 1143-1 Class V
-catalogDescription: |-
-  High class safe with V resistance level EN 1143-1.
-  It complies with BNB Regulation №8121z-444 for safes.
-descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Safe Type B is normally produced with 2 Class B locks.
-  - kind: features
-    title: Configuration options
-    text: ""
-    items:
-      - Additional locking, colors and protective measures are offered according
-        to customer requirements.
-  - kind: certification
-    text: |-
-      All models are certified with class V resistance level EN 1143-1.
-
-      It complies with BNB Regulation №8121z-444 for safes.
+cardLabel: "Resistance Grade V – EN 1143-1"
+catalogDescription: "High-security safe with resistance grade V under EN 1143-1.\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Type B safes are supplied as standard with two Class B locks."},{"kind":"features","title":"Configuration options","items":["Additional locking options, colours and security features are available to suit customer requirements."]},{"kind":"certification","title":"Certification and compliance","text":"All models are certified to resistance grade V under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."}]
 models:
   - name: B-801
     height: "600"
@@ -137,11 +121,7 @@ models:
     innerDepth: "476"
     weight: "1515"
 slug: seyf-tip-b
-attachments:
-  - phrase: V resistance level EN 1143-1
-    file: /products/uploads/safe-type-b.png
-  - phrase: BNB Regulation №8121z-444
-    file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+attachments: [{"phrase":"resistance grade V under EN 1143-1","file":"/products/uploads/æñ⌐σ-γ¿»-é.png"},{"phrase":"BNB Regulation No. 8121z-444","file":"https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13"}]
 image: /products/uploads/fixed-typea-main.png
 images:
   - /products/uploads/tipb-5-.png
@@ -150,10 +130,5 @@ images:
   - /products/uploads/tipb-4-.png
   - /products/uploads/tipb-6-.png
 modelDrawing: /products/uploads/fixed-typb-skica.png
-description: >-
-  and Additional locking, colors and protective measures are offered according
-  to customer requirements.
-
-
-  It complies with BNB Regulation No 8121z-44 for safes.
+description: "Type B safes are supplied as standard with two Class B locks.\n\nAdditional locking options, colours and security features are available to suit customer requirements.\n\nAll models are certified to resistance grade V under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
 ---

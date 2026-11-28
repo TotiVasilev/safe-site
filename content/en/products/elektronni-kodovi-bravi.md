@@ -1,29 +1,10 @@
 ---
-title: Electronic code locks
+title: "Electronic Combination Locks"
 urlSlug: elektronni-kodovi-bravi
 category: bravi
 order: 60
-catalogDescription: Braves use 1 million to 1 billion combinations and are built into safes and facilities up to the XIII
-  degree of protection under EN 1143-1.
-descriptionBlocks:
-- kind: paragraph
-  title: Description
-  text: 'Electronic code locks offer the highest security, flexibility and easy work.
-
-
-    Braves use from 1 million to 1 billion combinations and are built into safes and facilities up to the XIII degree of protection
-    under EN 1143-1.'
-  items: []
-- kind: features
-  title: Available manufacturers
-  items:
-  - 'KABA '
-  - STUV
-- kind: features
-  title: Configuration options
-  items:
-  - The choice of an appropriate electronic code lock depends on the specific security requirements, the construction of the
-    facility and the required level of access control.
+catalogDescription: "Electronic locks offer between one million and one billion possible combinations and are used in safes and security units with resistance grades up to XIII under EN 1143-1."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Electronic combination locks offer a high level of security, flexibility and ease of use.\n\nElectronic locks offer between one million and one billion possible combinations and are used in safes and security units with resistance grades up to XIII under EN 1143-1."},{"kind":"features","title":"Available manufacturers","items":["KABA","STUV"]},{"kind":"features","title":"Configuration options","items":["The choice of a suitable electronic combination lock depends on the specific security requirements, the construction of the equipment and the required level of access control."]}]
 lockCollection: false
 image: /products/uploads/elektronni-obshta-snimka.png
 images:
@@ -35,99 +16,23 @@ modelDrawing: ''
 models:
 - name: Tulox 100
   image: /products/uploads/elektronni-obshta-snimka.png
-  description: ' '
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: TULOX 100 is a hybrid locking system that combines an electronic lock for a safe with a mechanical emergency lock
-      (serial lock).
-    items:
-    - After entering the code, the TULOX 100 lock can be opened by turning the handle.
-    - The connection between the buckle and the code entry device shall be made by means of a robust spinel which ensures
-      precise transmission of the movement.
-  - kind: certification
-    title: Certification and compliance
-    text: 'Certificates: EN 1300B; VdS Class 2.
-
-
-      Suitable for safes corresponding to EN 1143-1, Class 0-V.'
+  description: "TULOX 100 is a hybrid locking system that combines an electronic safe lock with a mechanical emergency lock (service lock).\nAfter entering the code, the lock can be opened by turning the handle.\nThe lock and input unit are connected by a robust spindle for precise transmission of motion.\n\nEN 1300 B; VdS Class 2.\n\nSuitable for safes of resistance grades 0–V under EN 1143-1."
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"TULOX 100 is a hybrid locking system that combines an electronic safe lock with a mechanical emergency lock (service lock).","items":["After entering the code, the lock can be opened by turning the handle.","The lock and input unit are connected by a robust spindle for precise transmission of motion."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 B; VdS Class 2.\n\nSuitable for safes of resistance grades 0–V under EN 1143-1."}]
 - name: Combi B 90
-  description: ' '
+  description: "Partially changeable safe lock with a bolt mechanism.\nThe combination mechanism offers 17,600 theoretical combinations and the key mechanism offers 46,700.\nThis safe lock combines a combination mechanism and a key-operated mechanism. The safe can be unlocked with the key only after the correct combination has been entered using the three rotating dials. The combination can be changed using a sliding element on the rear of the lock.\n\nEN 1300; ECB-S; VdS Class 2. VdS approval numbers: M102323 (locking system), G113062 (bolt switch)."
   image: /products/uploads/combi-b-90.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Partially recalibrated safe lock with language mechanism.
-    items:
-    - The combination mechanism offers 17 600 theoretical combinations and the key mechanism - 46 700.
-    - This safe lock combines the characteristics of a combination mechanism and a key mechanism. Only after entering the
-      correct combination through the three rotating disks can the user unlock the key safe. The combination shall be changed
-      by a sliding element located on the back of the buckle.
-  - kind: certification
-    title: Certification and compliance
-    text: 'EN 1300, ECB-S, VdS class 2, VdS approval number: M102323 locking system, G113062 language switch'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Partially changeable safe lock with a bolt mechanism.","items":["The combination mechanism offers 17,600 theoretical combinations and the key mechanism offers 46,700.","This safe lock combines a combination mechanism and a key-operated mechanism. The safe can be unlocked with the key only after the correct combination has been entered using the three rotating dials. The combination can be changed using a sliding element on the rear of the lock."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300; ECB-S; VdS Class 2. VdS approval numbers: M102323 (locking system), G113062 (bolt switch)."}]
 - name: Cencon ATM
   image: /products/uploads/cencon-atm.png
-  description: 'High security electronic locks (type UL I)
-
-    SBSC High Security (Sweden, Denmark, Norway, Finland), VdS Class 2 (Germany), CE, EN 1300 Class B (EU)
-
-
-    Three modes of operation.
-
-
-    In view of the various groups of users with access to ATMs, the system offers three independent modes of operation - for
-    bank employees, cash charging teams and technical specialists.'
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: 'High security electronic locks (type UL I)
-
-
-      In view of the various groups of users with access to ATMs, the system offers three independent modes of operation -
-      for bank employees, cash charging teams and technical specialists.'
-    items:
-    - Three modes of operation.
-  - kind: certification
-    title: Certification and compliance
-    text: SBSC High Security (Sweden, Denmark, Norway, Finland), VdS Class 2 (Germany), CE, EN 1300 Class B (EU).
+  description: "High-security electronic locks (UL Type I).\n\nTo accommodate different groups of ATM users, the system offers three independent operating modes: for bank staff, cash replenishment teams and service technicians.\nThree operating modes.\n\nSBSC High Security (Sweden, Denmark, Norway, Finland); VdS Class 2 (Germany); CE; EN 1300 Class B (EU)."
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"High-security electronic locks (UL Type I).\n\nTo accommodate different groups of ATM users, the system offers three independent operating modes: for bank staff, cash replenishment teams and service technicians.","items":["Three operating modes."]},{"kind":"certification","title":"Certification and compliance","text":"SBSC High Security (Sweden, Denmark, Norway, Finland); VdS Class 2 (Germany); CE; EN 1300 Class B (EU)."}]
 - name: LA GARD Electronic
   image: /products/uploads/la-gard-electronic.png
-  description: " \n"
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Ideal for the commercial sector, financial and legal sphere, pharmaceutical industry, retail trade, storage in vaults,
-      state institutions (including law enforcement), as well as for residential needs and personal use.
-    items:
-    - The series includes five models and offers various features and options that cover almost any requirements for locking
-      mechanisms for safes.
-  - kind: certification
-    title: Certification and compliance
-    text: Certified by UL, VdS, EN 1300, SBSC, CNPP a2p
+  description: "Ideal for commercial applications, the financial and legal sectors, the pharmaceutical industry, retail, vault storage, government institutions (including law enforcement), residential applications and personal use.\nThe series includes five models with a range of features and options to meet virtually all safe locking requirements.\n\nUL, VdS, SBSC and CNPP a2p certification; EN 1300."
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Ideal for commercial applications, the financial and legal sectors, the pharmaceutical industry, retail, vault storage, government institutions (including law enforcement), residential applications and personal use.","items":["The series includes five models with a range of features and options to meet virtually all safe locking requirements."]},{"kind":"certification","title":"Certification and compliance","text":"UL, VdS, SBSC and CNPP a2p certification; EN 1300."}]
 - name: Paxos
   image: /products/uploads/paxos.png
-  description: 'Certificates: EN 1300 B, C, D
-
-
-    Paxos combines extreme reliability with ease of use, allowing easy connection of multiple locking and input devices within
-    a locking system.
-
-
-    In addition, the locking system can be monitored and configured remotely via an IP network using the programming software
-    AS384-NETW. Remote access to audit record data (the story of events) is also possible.
-
-    '
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Paxos combines extreme reliability with ease of use, allowing easy connection of multiple locking and input devices
-      within a locking system.
-    items:
-    - The locking system can be monitored and configured remotely via an IP network using the programming software AS384-NETW.
-      Remote access to audit record data (the story of events) is also possible.
-  - kind: certification
-    text: EN 1300 B, C, D
-    title: Certification and compliance
-description: ' '
+  description: "Paxos combines exceptional reliability with ease of use, enabling multiple locks and input units to be connected within a single locking system.\nThe locking system can be monitored and configured remotely over an IP network using AS384-NETW programming software. Remote access to audit trail data (event history) is also available.\n\nEN 1300 Classes B, C and D."
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Paxos combines exceptional reliability with ease of use, enabling multiple locks and input units to be connected within a single locking system.","items":["The locking system can be monitored and configured remotely over an IP network using AS384-NETW programming software. Remote access to audit trail data (event history) is also available."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 Classes B, C and D."}]
+description: "Electronic combination locks offer a high level of security, flexibility and ease of use.\n\nElectronic locks offer between one million and one billion possible combinations and are used in safes and security units with resistance grades up to XIII under EN 1143-1.\n\nKABA\nSTUV\n\nThe choice of a suitable electronic combination lock depends on the specific security requirements, the construction of the equipment and the required level of access control."
 ---

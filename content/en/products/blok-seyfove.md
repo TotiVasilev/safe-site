@@ -1,24 +1,11 @@
 ---
-title: Block safes
+title: "Modular Safe Deposit Boxes"
 urlSlug: blok-seyfove
 category: bankovi-produkti
 order: 20
-catalogDescription: Personal safes for valuable storage. They are installed in specially constructed secure bank vaults.
-description: ' '
-descriptionBlocks:
-- kind: paragraph
-  text: Block safes are personal safes for storage of valuables. They are installed in specially constructed secure bank vaults.
-    The standard execution has two-section lock. One section is a permit and the other section is a customer. The bank gives
-    permission to the client for one single unlock. A subsequent attempt to unlock occurs after subsequent authorisation of
-    the bank.
-  title: Description
-- kind: features
-  title: Configuration options
-  text: They are built on modules with dimensions 1816 mm., width 320 mm. and depth 400 mm.
-  items:
-  - The table indicates the composition of cells of 10 standard modules.
-  - Standard color-lightening Hammerschlak.
-  - Other options are being developed at the client's request.
+catalogDescription: "Individual safe deposit boxes for storing valuables, installed in purpose-built secure bank vaults."
+description: "These individual safe deposit boxes are designed for storing valuables in purpose-built secure bank vaults. The standard configuration features a dual-control lock, with one section controlled by the bank and the other by the customer. The bank authorises a single unlocking operation by the customer. Each subsequent unlocking attempt requires new authorisation from the bank.\n\nThe boxes are arranged in modules measuring 1,816 mm high, 320 mm wide and 400 mm deep.\nThe table shows the compartment layouts of ten standard modules.\nStandard finish: light grey hammer-effect coating.\nOther configurations can be developed upon request."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"These individual safe deposit boxes are designed for storing valuables in purpose-built secure bank vaults. The standard configuration features a dual-control lock, with one section controlled by the bank and the other by the customer. The bank authorises a single unlocking operation by the customer. Each subsequent unlocking attempt requires new authorisation from the bank."},{"kind":"features","title":"Configuration options","text":"The boxes are arranged in modules measuring 1,816 mm high, 320 mm wide and 400 mm deep.","items":["The table shows the compartment layouts of ten standard modules.","Standard finish: light grey hammer-effect coating.","Other configurations can be developed upon request."]}]
 models:
 - name: Block safes
 slug: blok-seyfove

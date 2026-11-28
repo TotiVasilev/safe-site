@@ -1,31 +1,10 @@
 ---
-title: Mechanical locks
+title: "Mechanical Locks"
 urlSlug: mehanichni-kluchalki
 category: bravi
 order: 50
-catalogDescription: In our catalogue you will find mechanical locks from established manufacturers such as Dormakaba, AGA
-  and WITTKOPP.
-descriptionBlocks:
-- kind: paragraph
-  title: Description
-  text: 'The mechanical locks are reliable locking mechanisms designed to ensure a high level of security and protection of
-    safes, vaults and other valuable storage facilities.
-
-
-    Depending on the specific model, locking and unlocking are performed by means of a mechanical key or code combination,
-    making them a practical and reliable solution for different applications.'
-- kind: paragraph
-  title: Available manufacturers
-  text: 'In our catalogue you will find mechanical locks from established manufacturers such as:'
-  items:
-  - Dormakaba
-  - AGA
-  - WITTKOPP
-- kind: features
-  title: Configuration options
-  items:
-  - The choice of suitable mechanical lock depends on the specific security requirements, the construction of the facility
-    and the required level of access control.
+catalogDescription: "Explore mechanical locks from established manufacturers such as Dormakaba, AGA and WITTKOPP."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Mechanical locks are reliable locking mechanisms designed to provide a high level of security for safes, vaults and other secure storage equipment.\n\nDepending on the model, locking and unlocking are performed using a mechanical key or a combination, making these locks a practical and reliable solution for various applications."},{"kind":"features","title":"Available manufacturers","items":["Dormakaba","AGA","WITTKOPP"]},{"kind":"features","title":"Configuration options","items":["The choice of a suitable mechanical lock depends on the specific security requirements, the construction of the equipment and the required level of access control."]}]
 lockCollection: false
 image: /products/uploads/wittkopp-1819-1821-1824.png
 images:
@@ -37,234 +16,40 @@ images:
 - /products/uploads/aga-b247.png
 models:
 - name: WITTKOPP 1819
-  description: ' '
+  description: "Series 18 is designed for lock security classes VdS 1–3 (EN 1300 Classes A–C).\nMaster key system: the master key operates every lock in the system, while each user key operates only one specific lock.\n\nHotel, small and home safes.\nGun safes.\nMaster key systems.\nSafes complying with VDMA security levels A/B.\nSafes of resistance grades 0–II under EN 1143-1.\n\nEN 1300 A; VdS Class 1; VdS Class A."
   image: /products/uploads/wittkopp-1819-1821-1824.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Series 18 designed for safety classes of locking mechanisms VdS 1 to 3 (EN 1300 A to C).
-    items:
-    - 'Main key locking mechanism: The main key is higher rank and activates every lock in the system, while the user keys
-      can only activate one particular lock.'
-  - kind: features
-    title: 'Perfect solution for:'
-    items:
-    - Hotel, small and home safes.
-    - Gun safes.
-    - Main key systems.
-    - Safety deposit boxes according to standard VDMA A/B.
-    - 'Safes according to standard EN 0 '
-  - kind: certification
-    title: Certification and compliance
-    text: 'Certificates: EN 1300 A; VdS class 1; VdS class A.'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Series 18 is designed for lock security classes VdS 1–3 (EN 1300 Classes A–C).","items":["Master key system: the master key operates every lock in the system, while each user key operates only one specific lock."]},{"kind":"features","title":"Ideal for","items":["Hotel, small and home safes.","Gun safes.","Master key systems.","Safes complying with VDMA security levels A/B.","Safes of resistance grades 0–II under EN 1143-1."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 A; VdS Class 1; VdS Class A."}]
 - name: WITTKOPP 1821
-  description: "\n "
+  description: "Series 18 is designed for lock security classes VdS 1–3 (EN 1300 Classes A–C).\nMaster key system: the master key operates every lock in the system, while each user key operates only one specific lock.\n\nHotel, small and home safes.\nGun safes.\nMaster key systems.\nSafes complying with VDMA security levels A/B.\nSafes of resistance grades 0–V under EN 1143-1.\n\nEN 1300 B; VdS Class 2; a2p Level B (E); IMP Class B; DNV Certificate; ECB-S."
   image: /products/uploads/wittkopp-1819-1821-1824.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Series 18 designed for safety classes of locking mechanisms VdS 1 to 3 (EN 1300 A to C).
-    items:
-    - 'Main key locking mechanism: The main key is of higher rank and triggers every lock in the system, while the user keys
-      can only activate one particular lock.'
-  - kind: features
-    title: 'Perfect solution for:'
-    items:
-    - Hotel, small and home safes.
-    - Gun safes.
-    - Main key systems.
-    - Safety deposit boxes according to standard VDMA A/B.
-    - 'Safes according to standard EN 0 '
-  - kind: certification
-    title: Certification and compliance
-    text: 'Certificates: EN 1300 B; VdS class 2 ;a2p Level B (E); IMP Class B; DNV Certificate; ECBS'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Series 18 is designed for lock security classes VdS 1–3 (EN 1300 Classes A–C).","items":["Master key system: the master key operates every lock in the system, while each user key operates only one specific lock."]},{"kind":"features","title":"Ideal for","items":["Hotel, small and home safes.","Gun safes.","Master key systems.","Safes complying with VDMA security levels A/B.","Safes of resistance grades 0–V under EN 1143-1."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 B; VdS Class 2; a2p Level B (E); IMP Class B; DNV Certificate; ECB-S."}]
 - name: WITTKOPP 1824
-  description: ' '
+  description: "Series 18 is designed for lock security classes VdS 1–3 (EN 1300 Classes A–C).\nChrome-plated lock housing. The lock offers over 58 million theoretical key variations.\n\nHotel and small home safes.\nGun safes.\nSafes complying with VDMA security levels A/B.\nSafes of resistance grades 0–XII under EN 1143-1.\n\nEN 1300 C; VdS Class 3; IMP Class C; listed in the BSI register."
   image: /products/uploads/wittkopp-1819-1821-1824.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Series 18 designed for safety classes of locking mechanisms VdS 1 to 3 (EN 1300, classes A to C).
-    items:
-    - Chrome housing on lock. This lock guarantees over 58 million theoretical profiles of the key.
-  - kind: features
-    title: 'Perfect solutions for:'
-    items:
-    - Hotel and small safes for home.
-    - Gun safes.
-    - Safety deposit boxes according to standard VDMA A/B.
-    - 'Safes according to standard EN 0 '
-  - kind: certification
-    title: Certification and compliance
-    text: 'Certificates: EN 1300 C; VdS Class 3; IMP Class C; entered in the register of BSI.'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Series 18 is designed for lock security classes VdS 1–3 (EN 1300 Classes A–C).","items":["Chrome-plated lock housing. The lock offers over 58 million theoretical key variations."]},{"kind":"features","title":"Ideal for","items":["Hotel and small home safes.","Gun safes.","Safes complying with VDMA security levels A/B.","Safes of resistance grades 0–XII under EN 1143-1."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 C; VdS Class 3; IMP Class C; listed in the BSI register."}]
 - name: Dormakaba Variator A
-  description: ' '
+  description: "Changeable-key bolt lock for safes of CEN resistance grades 0–II.\nConvenient key change from the front using a special tool (activator), without removing the inner door lining.\nStandard mounting dimensions.\n\nApproximately 280,000 theoretical combinations.\nThe key setting can also be changed using a sliding mechanism on the rear of the lock. The lock can be supplied in end-user mode or factory mode.\n\nEN 1300 A; ECB-S; VdS Class 1; CNPP a2p Level A; GOST Class B; IMP Class A; UL 437; ICECON Class A."
   image: /products/uploads/dormakaba-variator-a.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: A recoded lock with a safety-deposit box (Class CEN 0
-    items:
-    - Convenient for the user changing the code on the front side by means of a special tool (activator) - without the need
-      for disassembly of the inner lining of the door.
-    - Standard mounting dimensions.
-  - kind: features
-    title: Configuration options
-    items:
-    - Approximately 280,000 theoretical combinations.
-    - The change of code may also be performed by a sliding mechanism located on the back of the buckle. The lock can be delivered
-      in operating mode for the end user or factory mode.
-  - kind: certification
-    title: Certification and compliance
-    text: '- EN 1300 A
-
-      - ECB-S
-
-      - VdS class 1
-
-      - CNPP a2p level A
-
-      - GOST Class B
-
-      - IMP class A
-
-      - UL 437
-
-      - ICECON class A'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Changeable-key bolt lock for safes of CEN resistance grades 0–II.","items":["Convenient key change from the front using a special tool (activator), without removing the inner door lining.","Standard mounting dimensions."]},{"kind":"features","title":"Configuration options","items":["Approximately 280,000 theoretical combinations.","The key setting can also be changed using a sliding mechanism on the rear of the lock. The lock can be supplied in end-user mode or factory mode."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 A; ECB-S; VdS Class 1; CNPP a2p Level A; GOST Class B; IMP Class A; UL 437; ICECON Class A."}]
 - name: Dormakaba Praetor B
-  description: 'Certificates:
-
-    - EN 1300 B
-
-    - ECB-S, VdS class 2
-
-    - CNPP a2p level B
-
-    - GOST class C
-
-    - IMP class B
-
-    - ICECON class B
-
-
-    A locking mechanism with a language bolt for safes (Class CEN III
-
-
-
-
-    '
+  description: "Bolt locking mechanism for safes of CEN resistance grades III–V.\nApproximately 60 million theoretical combinations.\nStandard mounting dimensions.\n\nEN 1300 B; ECB-S; VdS Class 2; CNPP a2p Level B; GOST Class C; IMP Class B; ICECON Class B."
   image: /products/uploads/dormakaba-praetor-b.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: A locking mechanism with a language bolt for safes (Class CEN III
-    items:
-    - Approximately 60 million theoretical combinations.
-    - Standard mounting dimensions.
-  - kind: certification
-    title: Certification and compliance
-    text: '- EN 1300 B
-
-      - ECB-S, VdS class 2
-
-      - CNPP a2p level B
-
-      - GOST class C
-
-      - IMP class B
-
-      - ICECON class B'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Bolt locking mechanism for safes of CEN resistance grades III–V.","items":["Approximately 60 million theoretical combinations.","Standard mounting dimensions."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 B; ECB-S; VdS Class 2; CNPP a2p Level B; GOST Class C; IMP Class B; ICECON Class B."}]
 - name: Dormakaba Primus C
-  description: " \n"
+  description: "Locking mechanism with bolts for safes of CEN resistance grades VI–XII.\nApproximately 13 billion theoretical variations.\n\nStandard mounting dimensions.\nEach mechanism is guaranteed to be unique thanks to the large number of possible variations.\nKey components 86124 Servant K and 94012 Servant R offer additional variations compared with standard keys.\n\nEN 1300 C; ECB-S; VdS Class 3; GOST Class C; IMP Class C; ICECON Class C."
   image: /products/uploads/dormakaba-primus-c.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Lock mechanism with languages for safes (Class CEN VI
-    items:
-    - Approximately 13 billion theoretical variations.
-  - kind: features
-    title: Configuration options
-    items:
-    - Standard mounting dimensions.
-    - We guarantee that every mechanism is completely unique thanks to the huge number of possible variations.
-    - Key Elements 86124 Servant K and 94012 Servant R provide additional variations compared to standard keys.
-  - kind: certification
-    title: Certification and compliance
-    text: '- EN 1300 C
-
-      - ECB-S
-
-      - VdS class 3
-
-      - GOST class C
-
-      - IMP class C
-
-      - ICECON class C'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Locking mechanism with bolts for safes of CEN resistance grades VI–XII.","items":["Approximately 13 billion theoretical variations."]},{"kind":"features","title":"Configuration options","items":["Standard mounting dimensions.","Each mechanism is guaranteed to be unique thanks to the large number of possible variations.","Key components 86124 Servant K and 94012 Servant R offer additional variations compared with standard keys."]},{"kind":"certification","title":"Certification and compliance","text":"EN 1300 C; ECB-S; VdS Class 3; GOST Class C; IMP Class C; ICECON Class C."}]
 - name: AGA class A 246
-  description: " \n\n"
+  description: "Lock certified to EN 1300 Class A, with an 11 mm bolt throw.\nAGA supplies the lock as standard with two AGA-15G keys.\nDesigned for connection to a cable mechanism linked to the vault door locking mechanism (256, 257).\n\nKeys with different pin lengths are available.\nA version with a key guide (2900) fixed to the lock cover is available.\n\nVdS; A2P."
   image: /products/uploads/aga-a246.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: A lock certified according to EN 1300 class A with a language move 11 mm.
-    items:
-    - As standard execution, AGA delivers the lock with 2 AGA-15G keys.
-    - It is intended to be connected with a cable mechanism which is connected to the locking mechanism of the vault door
-      (256, 257).
-  - kind: features
-    title: Configuration options
-    items:
-    - Keys with different pin lengths are available.
-    - There is a version with a key guide (2900), mounted stationary in the buckle cover.
-  - kind: certification
-    title: Certification and compliance
-    text: '- VdS
-
-      - A2P'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Lock certified to EN 1300 Class A, with an 11 mm bolt throw.","items":["AGA supplies the lock as standard with two AGA-15G keys.","Designed for connection to a cable mechanism linked to the vault door locking mechanism (256, 257)."]},{"kind":"features","title":"Configuration options","items":["Keys with different pin lengths are available.","A version with a key guide (2900) fixed to the lock cover is available."]},{"kind":"certification","title":"Certification and compliance","text":"VdS; A2P."}]
 - name: AGA class A 248
-  description: " \n\n"
+  description: "Lock certified to EN 1300 Class A, with an 11 mm bolt throw and three locking points.\nAGA supplies the lock as standard with two AGA-15G keys.\nDesigned for connection to a cable mechanism linked to the vault door locking mechanism (256, 257).\n\nKeys with different pin lengths are available.\nA version with a key guide (2900) fixed to the lock cover is available.\n\nVdS; A2P."
   image: /products/uploads/aga-a248.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: A lock certified according to EN 1300 (Class A), with a move of 11 mm and 3 locking points.
-    items:
-    - Standard AGA delivers the lock with 2 AGA-15G keys.
-    - The possibility of connecting a cable mechanism is envisaged, which is connected with the locking mechanism of the vault
-      door (256, 257).
-  - kind: features
-    title: Configuration options
-    items:
-    - Keys with different pin lengths are available.
-    - There is a version with a key guide (2900), mounted stationary in the buckle cover.
-  - kind: certification
-    title: Certification and compliance
-    text: '- VdS
-
-      - A2P'
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Lock certified to EN 1300 Class A, with an 11 mm bolt throw and three locking points.","items":["AGA supplies the lock as standard with two AGA-15G keys.","Designed for connection to a cable mechanism linked to the vault door locking mechanism (256, 257)."]},{"kind":"features","title":"Configuration options","items":["Keys with different pin lengths are available.","A version with a key guide (2900) fixed to the lock cover is available."]},{"kind":"certification","title":"Certification and compliance","text":"VdS; A2P."}]
 - name: AGA class B 247
-  description: ' '
+  description: "Lock certified to EN 1300 Class B, with an 11 mm bolt throw.\n\nAGA supplies the lock as standard with two AGA-40G keys.\nZinc-coated hardened steel cover.\nPrepared for installation of a cable mechanism connected to the safe boltwork (256, 257).\n\nProvision for installing a lever-actuated component (chip) without dismantling the lock.\nKeys with different pin lengths are available.\nA version with a key guide (2900) fixed to the lock cover is available.\n\nVdS."
   image: /products/uploads/aga-b247.png
-  descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: 'A lock certified according to EN 1300 Class B with a language move 11 mm.
-
-      Standard AGA delivers the lock with 2 AGA-40G keys.'
-    items:
-    - Toughened steel cover with zinc coating.
-    - Prepared for installation of cable mechanism connecting with the regella system of the safe (256, 257).
-  - kind: features
-    title: Configuration options
-    text: ''
-    items:
-    - Capable of mounting an element (chip) activated by the lever without removing the buckle.
-    - Keys with different pin lengths are available.
-    - There is a version with key guide (2900), fixed to the lid.
-  - kind: certification
-    title: Certification and compliance
-    text: VdS
-description: ' '
+  descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Lock certified to EN 1300 Class B, with an 11 mm bolt throw.\n\nAGA supplies the lock as standard with two AGA-40G keys.","items":["Zinc-coated hardened steel cover.","Prepared for installation of a cable mechanism connected to the safe boltwork (256, 257)."]},{"kind":"features","title":"Configuration options","items":["Provision for installing a lever-actuated component (chip) without dismantling the lock.","Keys with different pin lengths are available.","A version with a key guide (2900) fixed to the lock cover is available."]},{"kind":"certification","title":"Certification and compliance","text":"VdS."}]
+description: "Mechanical locks are reliable locking mechanisms designed to provide a high level of security for safes, vaults and other secure storage equipment.\n\nDepending on the model, locking and unlocking are performed using a mechanical key or a combination, making these locks a practical and reliable solution for various applications.\n\nDormakaba\nAGA\nWITTKOPP\n\nThe choice of a suitable mechanical lock depends on the specific security requirements, the construction of the equipment and the required level of access control."
 ---

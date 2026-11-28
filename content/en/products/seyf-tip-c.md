@@ -1,28 +1,12 @@
 ---
-title: Safe Type C
+title: "Type C Safe"
 urlSlug: seyf-typ-c
 category: seyfove
 subcategory: svobodnostoyashti
 order: 30
-cardLabel: EN 1143-1 Class VI
-catalogDescription: |-
-  High-end safety deposit box with models certified to level VI under EN 1143-1.
-  It complies with BNB Regulation №8121z-444 for safes.
-descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Standardly available with two mechanical locks type C of EN 1300.
-  - kind: features
-    title: Configuration options
-    text: ""
-    items:
-      - Additional locking, colors and protective measures are offered according
-        to customer requirements.
-  - kind: certification
-    text: |-
-      High-end safe with models certified to VI EN 1143-1.
-
-      It complies with BNB Regulation №8121z-444 for safes.
+cardLabel: "Resistance Grade VI – EN 1143-1"
+catalogDescription: "High-security safe range with models certified up to resistance grade VI under EN 1143-1.\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Supplied as standard with two Class C mechanical locks in accordance with EN 1300."},{"kind":"features","title":"Configuration options","items":["Additional locking options, colours and security features are available to suit customer requirements."]},{"kind":"certification","title":"Certification and compliance","text":"Models are certified up to resistance grade VI under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."}]
 lockItems: []
 models:
   - name: C-801
@@ -138,9 +122,7 @@ models:
     innerDepth: "440"
     weight: "1920"
 slug: seyf-tip-c
-attachments:
-  - phrase: BNB Regulation №8121z-444
-    file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+attachments: [{"phrase":"BNB Regulation No. 8121z-444","file":"https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13"},{"phrase":"resistance grade VI under EN 1143-1","file":"/products/uploads/seyf-tip-c.png"}]
 image: /products/uploads/fixed-typea-main.png
 images:
   - /products/uploads/tipb-5-.png
@@ -149,5 +131,5 @@ images:
   - /products/uploads/tipb-4-.png
   - /products/uploads/tipb-6-.png
 modelDrawing: /products/uploads/fixed-typearazmeri-skica-1.png
-description: " "
+description: "Supplied as standard with two Class C mechanical locks in accordance with EN 1300.\n\nAdditional locking options, colours and security features are available to suit customer requirements.\n\nModels are certified up to resistance grade VI under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
 ---

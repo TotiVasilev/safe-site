@@ -1,28 +1,12 @@
 ---
-title: Deposit Safe Type The drawer
+title: "Drawer-Type Deposit Safe"
 urlSlug: depozit-seyf-chekmedzhe
 category: seyfove
 subcategory: depozitni-seyfove
 order: 20
-catalogDescription: Designed for depositing money and documents in working and off-duty hours.
-description: '   '
-descriptionBlocks:
-- kind: paragraph
-  text: 'The safe is intended for depositing money and documents in working and off-duty times of the bank.
-
-
-    The deposit door is complete with the standard execution with 10 client keys.'
-  title: Description
-  items: []
-- kind: features
-  title: Configuration options
-  items:
-  - Colors, position dimensions, number of locks, keys, types of protection, and other individual customer requirements outside
-    those are agreed further.
-- kind: certification
-  title: Certification and compliance
-  items: []
-  text: The safe door is equipped with a standard performance with two locks class EN 1300.
+catalogDescription: "Designed for depositing cash and documents during and outside banking hours."
+description: "The safe is designed for depositing cash and documents during and outside banking hours.\n\nThe deposit door is supplied as standard with ten customer keys.\n\nColours, overall dimensions, the number of locks and keys, security features and other specific customer requirements can be agreed individually.\n\nThe safe door is fitted as standard with two Class B locks in accordance with EN 1300."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"The safe is designed for depositing cash and documents during and outside banking hours.\n\nThe deposit door is supplied as standard with ten customer keys."},{"kind":"features","title":"Configuration options","items":["Colours, overall dimensions, the number of locks and keys, security features and other specific customer requirements can be agreed individually."]},{"kind":"certification","title":"Certification and compliance","text":"The safe door is fitted as standard with two Class B locks in accordance with EN 1300."}]
 models:
 - name: SH-1
   height: '1500'

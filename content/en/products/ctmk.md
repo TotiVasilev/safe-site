@@ -1,27 +1,12 @@
 ---
-title: Wall Safe Type CTMK
+title: "CTMK Wall Safe"
 urlSlug: ctmk
 category: seyfove
 subcategory: stenni
 order: 20
 cardLabel: ""
-catalogDescription: Wall safe with category II and electronic or mechanical code
-  lock class A according to EN 1300.
-descriptionBlocks:
-  - kind: features
-    items:
-      - Colors and additional protections are agreed according to the individual
-        requirements of the client.
-  - kind: certification
-    title: Certification and compliance
-    items: []
-    text: >+
-      The construction is designed to meet the second degree of resistance under
-      BDS EN 1143-1.
-
-
-      Locking with one mechanical lock class A according to EN 1300.
-
+catalogDescription: "Wall safe with resistance grade II and a Class A electronic or mechanical combination lock under EN 1300."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Equipped with one Class A mechanical lock in accordance with EN 1300."},{"kind":"features","title":"Configuration options","items":["Colours and additional security features can be customised to meet individual customer requirements."]},{"kind":"certification","title":"Certification and compliance","text":"The construction is designed to meet resistance grade II requirements under BDS EN 1143-1."}]
 models:
   - name: CTMK-1
     height: "375"
@@ -76,5 +61,5 @@ image: /products/uploads/main-typ-ctmk.png
 images:
   - /products/uploads/typ-ctmk-new.png
 modelDrawing: /products/uploads/fixed-typ-ctmk-skica.png
-description: " "
+description: "Equipped with one Class A mechanical lock in accordance with EN 1300.\n\nColours and additional security features can be customised to meet individual customer requirements.\n\nThe construction is designed to meet resistance grade II requirements under BDS EN 1143-1."
 ---

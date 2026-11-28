@@ -1,27 +1,11 @@
 ---
-title: Key safes
+title: "Key Safes"
 urlSlug: key-storage
 category: bankovi-produkti
 order: 10
-cardLabel: EN 1143-1 Class V
-catalogDescription: Specially designed key safes.
-descriptionBlocks:
-  - kind: features
-    title: Description
-    text: Specially designed key safes.
-    items:
-      - Fixed hooks marked with consecutive numbers for unique determination of
-        the locations of the relevant keys.
-      - Two Class B locks according to EN 1300 shall be installed on all safes.
-  - kind: features
-    title: Configuration options
-    items:
-      - Additional locking, colors and protective measures are offered according
-        to customer requirements.
-  - kind: certification
-    title: Certification and compliance
-    text: A safety deposit box model B-802 of the V resistance level EN 1143-1 has
-      been used.
+cardLabel: "Resistance Grade V – EN 1143-1"
+catalogDescription: "Safes specifically designed for key storage."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"Safes specifically designed for key storage."},{"kind":"features","title":"Features","items":["Fixed, sequentially numbered hooks for easy identification of individual key positions.","All safes are fitted with two Class B locks in accordance with EN 1300."]},{"kind":"features","title":"Configuration options","items":["Additional locking options, colours and security features are available to suit customer requirements."]},{"kind":"certification","title":"Certification and compliance","text":"Based on the B-802 safe with resistance grade V under EN 1143-1."}]
 models:
   - name: K-280
     height: "700"
@@ -35,9 +19,7 @@ models:
     depth: "600"
     weight: "465"
 slug: seyfove-za-klyuchove
-attachments:
-  - phrase: V resistance level EN 1143-1
-    file: /products/uploads/safe-type-b.png
+attachments: [{"phrase":"resistance grade V under EN 1143-1","file":"/products/uploads/æñ⌐σ-γ¿»-é.png"}]
 image: /products/uploads/kluchove.png
-description: "    "
+description: "Safes specifically designed for key storage.\n\nFixed, sequentially numbered hooks for easy identification of individual key positions.\nAll safes are fitted with two Class B locks in accordance with EN 1300.\n\nAdditional locking options, colours and security features are available to suit customer requirements.\n\nBased on the B-802 safe with resistance grade V under EN 1143-1."
 ---

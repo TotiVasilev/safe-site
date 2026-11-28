@@ -1,5 +1,5 @@
 ---
-title: Free standing
+title: "Freestanding Safes"
 category: seyfove
 order: 10
 ---

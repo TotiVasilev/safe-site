@@ -1,34 +1,12 @@
 ---
-title: "Type ET "
+title: "Type ET"
 urlSlug: tip-et
 category: seyfove
 subcategory: ednokrilni-trezorni-seyfove
 order: 20
-cardLabel: EN 1143-1 Class V
-catalogDescription: |-
-  Single-wing safe category V with reinforced metal policies.
-  It complies with BNB Regulation №8121z-444 for safes.
-descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: The safe is designed to store money and documents in small bank offices
-      where there are no special rooms equipped as a bank vault.
-    items:
-      - The outer door shall be fitted with a minimum of two locks of class In
-        on EN 1300.
-  - kind: features
-    title: Configuration options
-    items:
-      - Additional locking, colors and protective measures are offered according
-        to customer requirements.
-  - kind: certification
-    title: Certification and compliance
-    text: >-
-      Safe Type ET holds a V degree of resistance certificate within the meaning
-      of EN1143-1.
-
-
-      It complies with BNB Regulation №8121z-444 for safes.
+cardLabel: "Resistance Grade V – EN 1143-1"
+catalogDescription: "Grade V single-door safe with reinforced metal shelves.\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"The safe is designed to store cash and documents in small bank branches without dedicated bank vault rooms."},{"kind":"features","title":"Locking","items":["The outer door is fitted with at least two Class B locks in accordance with EN 1300."]},{"kind":"features","title":"Configuration options","items":["Additional locking options, colours and security features are available to suit customer requirements."]},{"kind":"certification","title":"Certification and compliance","text":"The Type ET safe is certified to resistance grade V under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."}]
 models:
   - name: ET
     height: "1800"
@@ -39,22 +17,10 @@ models:
     innerDepth: "426"
     weight: "1430"
 slug: tip-et
-attachments:
-  - phrase: "category V "
-    file: /products/uploads/safe-type-b.png
-  - phrase: V degree of resistance certificate within the meaning of EN1143-1
-    file: /products/uploads/safe-type-b.png
-  - phrase: BNB Regulation №8121z-444
-    file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+attachments: [{"phrase":"resistance grade V under EN 1143-1","file":"/products/uploads/æñ⌐σ-γ¿»-é.png"},{"phrase":"BNB Regulation No. 8121z-444","file":"https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13"}]
 image: /products/uploads/main-typ-et-2-.png
 images:
   - /products/uploads/typ-et-2-.png
 modelDrawing: /products/uploads/fixed-typ-et-skica.png
-description: >
-  The safe is designed to store money and documents in small bank offices where
-  there are no special rooms equipped as a bank vault. Represents a safe type C
-  and holds a V degree of resistance certificate within the meaning of EN1143-1.
-  The outer door shall be fitted with a minimum of two Class B locks per EN
-  1300. Additional locks, blockages and colors are executed according to
-  customer requirements.
+description: "The safe is designed to store cash and documents in small bank branches without dedicated bank vault rooms.\n\nThe outer door is fitted with at least two Class B locks in accordance with EN 1300.\n\nAdditional locking options, colours and security features are available to suit customer requirements.\n\nThe Type ET safe is certified to resistance grade V under EN 1143-1.\n\nComplies with the requirements for safes under BNB Regulation No. 8121z-444."
 ---

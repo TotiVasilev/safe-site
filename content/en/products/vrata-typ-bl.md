@@ -1,36 +1,12 @@
 ---
-title: Door Type BL
+title: "BL IV Security Door"
 urlSlug: vrata-typ-bl
 category: trezorni-resheniya
 order: 30
-cardLabel: BDS EN 1627
-catalogDescription: RC4 Class according to BDS EN 1627.
-descriptionBlocks:
-  - kind: paragraph
-    title: Description
-    text: Metal security door with RC4 burglary resistance classification according
-      to BDS EN 1627:2021, designed for premises with increased security
-      requirements. Certified for burglary resistance against attacks from both
-      sides.
-  - kind: features
-    title: Configuration options
-    items:
-      - "Frame: Made of 4 mm thick bent steel sheet, secured to the wall using
-        steel mounting plates and anchor bolts."
-      - "Door Leaf: Double-layer construction made of 2 mm thick steel sheet,
-        reinforced with 5 vertical S-shaped ribs made of 2.5 mm thick steel
-        sheet."
-      - 2 hinges with a diameter of 26 mm and a length of 80 mm, along with 3
-        passive locking bolts.
-      - "Locking System: Gerda ZM 1000 M lock with Mul-T-Lock Classic Pro
-        cylinder and Rostex R4/Mandelo protective hardware."
-      - "Dimensions: Height from 1030 to 2500 mm and width from 550 to 1350 mm."
-  - kind: certification
-    title: Certification and compliance
-    text: Burglary Resistance Class RC4 according to BDS EN 1627.
-attachments:
-  - phrase: BDS EN 1627
-    file: /products/uploads/door-metal-armored-type-bl-iv.png
+cardLabel: "BDS EN 1627"
+catalogDescription: "BL IV high-security steel door with burglary resistance classification under BDS EN 1627."
+descriptionBlocks: [{"kind":"paragraph","title":"Description","text":"The BL IV metal security door is designed to protect premises with heightened security and burglary resistance requirements.","items":["The construction features a reinforced metal door leaf, a robust steel frame and a multi-point locking system providing a high level of mechanical resistance."]},{"kind":"features","title":"Configuration options","items":["Frame: made from 4 mm thick bent steel sheet and secured to the wall using steel mounting plates and anchor bolts.","Door leaf: double-layer construction made of 2 mm thick steel sheet, reinforced with five vertical S-shaped ribs made of 2.5 mm thick steel sheet.","Hinges: two hinges, 26 mm in diameter and 80 mm long, and three passive locking bolts.","Locking system: Gerda ZM 1000 M lock with Mul-T-Lock Classic Pro cylinder and protective door hardware.","Dimensions: height 1,030–2,500 mm; width 550–1,350 mm."]},{"kind":"certification","title":"Certification and compliance","text":"Complies with BDS EN 1627 for burglary resistance class RC4."}]
+attachments: [{"file":"/products/uploads/éαáγá-¼ñγá½¡á-í½¿¡ñ¿αá¡á-γ¿»-bl-iv.png","phrase":"BDS EN 1627"}]
 image: /products/uploads/vrata-main.png
 images:
   - /products/uploads/vrata.png
