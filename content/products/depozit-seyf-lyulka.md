@@ -6,7 +6,6 @@ subcategory: depozitni-seyfove
 order: 10
 catalogDescription: "За депозиране на пари и документи в неработно време, при
   липса на специално оборудвано помещение за нощен трезор. "
-description: "  "
 descriptionBlocks:
   - kind: paragraph
     title: Описание
@@ -16,7 +15,7 @@ descriptionBlocks:
       нощен трезор, без клиента да влиза в банката. 
 
 
-      Вратата за депозиране се комплектова при стандартното изпълнение с 10 бр. клиентски ключа.
+      Вратата за депозиране се комплектова при стандартно изпълнение с 10 бр. клиентски ключа.
   - kind: features
     title: Възможности за конфигурация
     text: ""
@@ -52,4 +51,5 @@ images:
   - /products/uploads/typ-lulka-3-.png
   - /products/uploads/typ-lulka-4-.png
 modelDrawing: /products/uploads/fixed-typ-lulka-skica.png
+description: "  "
 ---
