@@ -6,7 +6,7 @@ subcategory: dvukrilni-trezorni-seyfove
 order: 10
 cardLabel: Степен V по EN 1143-1
 catalogDescription: |-
-  Двукрил сейф категория V с модулни депозитни сейфове. 
+  Двукрил сейф от категория V с модулни депозитни сейфове. 
   Kомплектова се минимум с два броя брави клас В по ЕN 1300.
 descriptionBlocks:
   - kind: paragraph
@@ -16,7 +16,7 @@ descriptionBlocks:
       специални помещения оборудвани като граждански трезор. 
 
 
-      Представлява сейф с две врати, от които едната („покриващата“) се комплектова минимум с два броя брави клас В по EN 1300.
+      Представлява сейф с две врати, от които едната („покриващата“) се комплектова минимум с две брави клас В по EN 1300.
   - kind: features
     title: Възможности за конфигурация
     items:
@@ -24,8 +24,7 @@ descriptionBlocks:
         изискванията на клиента.
   - kind: certification
     title: Сертификация и съответствие
-    text: Сейф Тип DD е проектиран за V степен на съпротивление по смисъла на EN
-      1143-1.
+    text: Сейфът Тип DD е проектиран за степен V на съпротивление по EN 1143-1.
 models:
   - depth: "650"
     width: "1550"
@@ -40,7 +39,7 @@ slug: tip-dd
 attachments:
   - phrase: категория V
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
-  - phrase: V степен на съпротивление по смисъла на EN 1143-1
+  - phrase: степен V на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
 image: /products/uploads/main-typ-dd.png
 modelDrawing: /products/uploads/fixed-typ-dd-skica.png
