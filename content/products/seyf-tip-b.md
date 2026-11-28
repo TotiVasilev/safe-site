@@ -6,12 +6,12 @@ subcategory: svobodnostoyashti
 order: 20
 cardLabel: Степен V по EN 1143-1
 catalogDescription: |-
-  Висок клас сейф с V степен на съпротивление по EN 1143-1.
+  Висок клас сейф със степен V на съпротивление по EN 1143-1.
   Отговаря на наредба на БНБ №8121з-444 за сейфове.
 descriptionBlocks:
   - kind: paragraph
     title: Описание
-    text: Сейф Тип B стандартно се произвежда с 2 брави клас B.
+    text: Сейфът Тип B стандартно се произвежда с 2 брави клас B.
   - kind: features
     title: Възможности за конфигурация
     text: ""
@@ -20,7 +20,7 @@ descriptionBlocks:
         изискванията на клиента.
   - kind: certification
     text: |-
-      Всички модели са сертифицирани с V степен на съпротивление по EN 1143-1.
+      Всички модели са сертифицирани със степен V на съпротивление по EN 1143-1.
 
       Отговаря на наредба на БНБ №8121з-444 за сейфове.
 models:
@@ -138,7 +138,7 @@ models:
     weight: "1515"
 slug: seyf-tip-b
 attachments:
-  - phrase: V степен на съпротивление по EN 1143-1
+  - phrase: степен V на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
   - file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
     phrase: БНБ №8121з-444
