@@ -6,7 +6,6 @@ subcategory: depozitni-seyfove
 order: 20
 catalogDescription: "Предназначен за депозиране на пари и документи в работно и
   извънработно време. "
-description: "   "
 descriptionBlocks:
   - kind: paragraph
     text: >-
@@ -14,7 +13,7 @@ descriptionBlocks:
       извънработно време на банката.
 
 
-      Вратата за депозиране се комплектова при стандартното изпълнение с 10 бр. клиентски ключа.
+      Вратата за депозиране се комплектова при стандартно изпълнение с 10 бр. клиентски ключа.
     title: Описание
     items: []
   - kind: features
@@ -52,4 +51,5 @@ images:
   - /products/uploads/typ-lulka-3-.png
   - /products/uploads/typ-lulka-2-.png
 modelDrawing: /products/uploads/fixed-typ-chekmedje-skica.png
+description: "   "
 ---
