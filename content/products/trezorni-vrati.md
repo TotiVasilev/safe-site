@@ -7,7 +7,7 @@ cardLabel: Степен VII по EN 1143-1
 catalogDescription: >-
   Многослойни трезорни врати за банкови трезори и защитени помещения.
 
-  Отговаря на наредба на БНБ за трезорни помещения. Съответства на БДС EN 1143-1.
+  Отговаря на наредбата на БНБ за трезорни помещения. Съответства на БДС EN 1143-1.
 descriptionBlocks:
   - kind: paragraph
     title: Описание
@@ -28,9 +28,9 @@ descriptionBlocks:
   - kind: certification
     title: Сертификация и съответствие
     text: |+
-      Врата модел 320 постигна VII степен на съпротивление според EN 1143-1.
+      Врата модел 320 постигна степен VII на съпротивление според EN 1143-1.
 
-      Отговаря на наредба на БНБ за трезорни помещения.
+      Отговаря на наредбата на БНБ за трезорни помещения.
 
 models:
   - name: "310"
@@ -49,9 +49,9 @@ slug: trezorni-vrati
 attachments:
   - phrase: БДС EN 1143-1
     file: /products/uploads/æαñº«α¡á-óαáγá-¼«ññ½-320.png
-  - phrase: VII степен на съпротивление според EN 1143-1
+  - phrase: степен VII на съпротивление според EN 1143-1
     file: /products/uploads/æαñº«α¡á-óαáγá-¼«ññ½-320.png
-  - phrase: наредба на БНБ
+  - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
 image: /products/uploads/trezorni-vrati.png
 modelDrawing: /products/uploads/fixed-trezorni-vrati-skica.png
