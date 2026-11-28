@@ -18,13 +18,13 @@ descriptionBlocks:
     title: Възможности за конфигурация
     items:
       - Здрава метална конструкция.
-      - Mеханизъм за времево заключване или забавено отключване.  Защита срещу
+      - Mеханизъм за времево заключване или забавено отключване. Защита срещу
         неоторизиран достъп и опити за обир.
       - Допълнително заключване, цветове и защитни мерки се предлагат според
         изискванията на клиента.
   - kind: certification
     text: |
-      Отговаря на наредба на БНБ за сейфове.
+      Отговаря на наредбата на БНБ за сейфове.
 
       БДС EN 1143-2 за D-0 клас на устойчивост.
     title: Сертификация и съответствие
@@ -38,7 +38,7 @@ slug: depozit-seyf-typ-multiseyf
 attachments:
   - phrase: БДС EN 1143-2
     file: /products/uploads/äñ»«º¿γñ¡-ßñ⌐σ-γ¿»-dc.png
-  - phrase: наредба на БНБ
+  - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
 image: /products/uploads/typ-multiseyf.png
 images:
