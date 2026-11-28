@@ -3,7 +3,7 @@ title: Механични кодови ключалки
 urlSlug: mehanichni-kodovi-kluchalki
 category: bravi
 order: 40
-cardLabel: Клас А до C по EN 1300
+cardLabel: Клас А-C по EN 1300
 catalogDescription: Механичните кодови ключалки на концерна Dormakaba от серията LA GARD.
 descriptionBlocks:
   - kind: paragraph
@@ -57,7 +57,7 @@ models:
         title: Описание
         text: ""
         items:
-          - 3-дисков кодов механизъм (комбинационна брава) от клас VdS 2
+          - 3-дисков кодов механизъм (комбинационна брава) от клас VdS 2.
           - Стандартни монтажни размери.
           - Възможност за промяна на кода.
           - Фиксиран език; език и блокиращ лост, изработени чрез леене под
