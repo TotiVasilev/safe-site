@@ -6,11 +6,8 @@ subcategory: domashen-seyf
 order: 10
 catalogDescription: |-
   Компактно решение за съхранение на лични ценности и документи.
-  Отговаря на наредба на БНБ за сейфове.
+  Отговаря на наредбата на БНБ за сейфове.
 descriptionBlocks:
-  - kind: certification
-    text: Отговаря на наредба на БНБ за сейфове.
-    title: Сертификация и съответствие
   - kind: paragraph
     title: Описание
     text: |
@@ -21,6 +18,9 @@ descriptionBlocks:
       - Допълнително заключване, размери, цветове и защитни мерки се предлагат
         според изискванията на клиента.
     title: Възможности за конфигурация
+  - kind: certification
+    text: Отговаря на наредба на БНБ за сейфове.
+    title: Сертификация и съответствие
 image: /products/uploads/domashen-seyf.png
 images:
   - /products/uploads/domashen-seyf-2-.png
@@ -36,7 +36,7 @@ models:
     weight: "90"
 slug: domashen-seyf
 attachments:
-  - phrase: наредба на БНБ
+  - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
 description: " "
 ---
