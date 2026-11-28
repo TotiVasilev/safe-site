@@ -5,13 +5,13 @@ category: seyfove
 subcategory: dvukrilni-trezorni-seyfove
 order: 20
 cardLabel: Степен V по EN 1143-1
-catalogDescription: Двукрил сейф категория V с усилени метални полици.
-  Стандартно заключване е с две брави клас В по EN 1300.
+catalogDescription: Двукрил Сейф Тип B от категория V с усилени метални полици.
+  Стандартното заключване е с две брави клас В по EN 1300.
 descriptionBlocks:
   - kind: paragraph
     title: Описание
     text: Сейфът е предназначен за съхранение на пари и документи в малки банкови
-      офиси, в които няма изградени специални помещения оборудвани като банков
+      офиси, в които няма изградени специални помещения, оборудвани като банков
       трезор.
   - kind: features
     title: Възможности за конфигурация
@@ -20,8 +20,7 @@ descriptionBlocks:
         изискванията на клиента.
   - kind: certification
     title: Сертификация и съответствие
-    text: Сейф Тип DT е проектиран за V степен на съпротивление по смисъла на EN
-      1143-1.
+    text: Сейфът Тип DT е проектиран за степен V на съпротивление EN 1143-1.
 models:
   - name: DT
     height: "1800"
@@ -35,7 +34,7 @@ slug: tip-dt
 attachments:
   - phrase: категория V
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
-  - phrase: V степен на съпротивление по смисъла на EN 1143-1
+  - phrase: степен V на съпротивление EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
 image: /products/uploads/main-typ-dt.png
 modelDrawing: /products/uploads/fixed-typ-dt-skica.png
