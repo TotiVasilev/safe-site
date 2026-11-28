@@ -20,7 +20,7 @@ descriptionBlocks:
         изискванията на клиента.
   - kind: certification
     title: Сертификация и съответствие
-    text: Сейфът Тип DT е проектиран за степен V на съпротивление EN 1143-1.
+    text: Сейфът Тип DT е проектиран за степен V на съпротивление по EN 1143-1.
 models:
   - name: DT
     height: "1800"
@@ -34,7 +34,7 @@ slug: tip-dt
 attachments:
   - phrase: категория V
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
-  - phrase: степен V на съпротивление EN 1143-1
+  - phrase: степен V на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
 image: /products/uploads/main-typ-dt.png
 modelDrawing: /products/uploads/fixed-typ-dt-skica.png
