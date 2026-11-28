@@ -5,7 +5,7 @@ category: seyfove
 subcategory: stenni
 order: 20
 cardLabel: ""
-catalogDescription: Стенен сейф с II категория и електронна или механична кодова
+catalogDescription: Стенен сейф с категория и електронна или механична кодова
   брава клас A по EN 1300.
 descriptionBlocks:
   - kind: features
@@ -16,7 +16,7 @@ descriptionBlocks:
     title: Сертификация и съответствие
     items: []
     text: >+
-      Конструкцията е проектирана да отговори на ІІ степен на съпротивление по
+      Конструкцията е проектирана да отговори на степен ІІ на съпротивление по
       БДС ЕN 1143-1. 
 
 
