@@ -6,7 +6,7 @@ subcategory: svobodnostoyashti
 order: 10
 cardLabel: Степен IV по EN 1143-1
 catalogDescription: |-
-  Висок клас сейф с IV степен на съпротивление по EN 1143-1.
+  Висок клас сейф с степен IV на съпротивление по EN 1143-1.
   Отговаря на наредба на БНБ №8121з-444 за сейфове.
 descriptionBlocks:
   - kind: intro
@@ -21,7 +21,7 @@ descriptionBlocks:
   - kind: certification
     title: Сертификация и съответствие
     text: >-
-      Сейфът е изпитан и има сертификат за IV степен на съпротивление по EN
+      Сейфът е изпитан и има сертификат за степен IV на съпротивление по EN
       1143-1, с изключение на А-802.
 
 
@@ -79,7 +79,7 @@ slug: seyf-tip-a
 attachments:
   - phrase: БНБ №8121з-444
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
-  - phrase: IV степен на съпротивление по EN 1143-1
+  - phrase: степен IV на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-ç.png
 image: /products/uploads/fixed-typea-main.png
 images:
