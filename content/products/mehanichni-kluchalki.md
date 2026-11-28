@@ -86,7 +86,7 @@ models:
           - Сейфове по стандарт EN 0 – V.
       - kind: certification
         title: Сертификация и съответствие
-        text: "Сертификати: EN 1300 B; VdS class 2 ;a2p Level B (E); IMP Class B; DNV
+        text: "Сертификати: EN 1300 B; VdS class 2; a2p Level B (E); IMP Class B; DNV
           Certificate; ECBS"
   - name: WITTKOPP 1824
     description: " "
@@ -100,7 +100,7 @@ models:
           - Хромиран корпус на ключалката. Тази ключалка гарантира над 58
             милиона теоретични профила на ключа.
       - kind: features
-        title: "Идеално решения за:"
+        title: "Идеално решениe за:"
         items:
           - Хотелски и малки сейфове за дома.
           - Сейфове за оръжие.
@@ -132,29 +132,10 @@ models:
             режим.
       - kind: certification
         title: Сертификация и съответствие
-        text: |-
-          - EN 1300 A
-          - ECB-S
-          - VdS клас 1
-          - CNPP a2p ниво A
-          - GOST клас B
-          - IMP клас A
-          - UL 437
-          - ICECON клас A
+        text: EN 1300 A; ECB-S; VdS клас 1; CNPP a2p ниво A; GOST клас B; IMP клас A; UL
+          437; ICECON клас A
   - name: Dormakaba Praetor B
-    description: |+
-      Сертификати: 
-      - EN 1300 B
-      - ECB-S, VdS клас 2
-      - CNPP a2p ниво B
-      - GOST клас C
-      - IMP клас B
-      - ICECON клас B
-
-      Заключващ механизъм с езиков болт за сейфове (клас CEN III–V).
-
-
-
+    description: "\n\n\n\n"
     image: /products/uploads/dormakaba-praetor-b.png
     descriptionBlocks:
       - kind: paragraph
@@ -165,13 +146,8 @@ models:
           - Стандартни монтажни размери.
       - kind: certification
         title: Сертификация и съответствие
-        text: |-
-          - EN 1300 B
-          - ECB-S, VdS клас 2
-          - CNPP a2p ниво B
-          - GOST клас C
-          - IMP клас B
-          - ICECON клас B
+        text: EN 1300 B; ECB-S, VdS клас 2; CNPP a2p ниво B; GOST клас C; IMP клас B;
+          ICECON клас B
   - name: Dormakaba Primus C
     description: "\ \n"
     image: /products/uploads/dormakaba-primus-c.png
@@ -191,13 +167,7 @@ models:
             допълнителни вариации спрямо стандартните ключове.
       - kind: certification
         title: Сертификация и съответствие
-        text: |-
-          - EN 1300 C
-          - ECB-S
-          - VdS клас 3
-          - GOST клас C
-          - IMP клас C
-          - ICECON клас C
+        text: EN 1300 C; ECB-S; VdS клас 3; GOST клас C; IMP клас C; ICECON клас C
   - name: AGA class A 246
     description: "\ \n\n"
     image: /products/uploads/aga-a246.png
@@ -206,7 +176,7 @@ models:
         title: Описание
         text: Ключалка, сертифицирана по стандарт EN 1300, клас A, с ход на езика 11 мм.
         items:
-          - Като стандартно изпълнение, AGA доставя ключалката с 2 ключа тип
+          - Като стандартно изпълнение AGA доставя ключалката с 2 ключа тип
             AGA-15G.
           - Предвидена е за свързване с кабелен механизъм, който се съединява
             със заключващия механизъм на трезорната врата (256, 257).
@@ -218,9 +188,7 @@ models:
             капака на ключалката.
       - kind: certification
         title: Сертификация и съответствие
-        text: |-
-          - VdS
-          - A2P
+        text: VdS; A2P
   - name: AGA class A 248
     description: "\ \n\n"
     image: /products/uploads/aga-a248.png
@@ -241,9 +209,7 @@ models:
             капака на ключалката.
       - kind: certification
         title: Сертификация и съответствие
-        text: |-
-          - VdS
-          - A2P
+        text: VdS; A2P
   - name: AGA class B 247
     description: " "
     image: /products/uploads/aga-b247.png
