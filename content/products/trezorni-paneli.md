@@ -49,6 +49,8 @@ attachments:
     file: /products/uploads/î«ñπ½¡«-γαñº«α¡«-»«¼ñθñ¡¿ñ-γ¿»-s-ii.png
   - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+  - phrase: БДС EN 1143-1 за клас II на устойчивост
+    file: /products/uploads/модулно-трезорно-помещение-тип-т.png
 image: /products/uploads/main-trezorni-paneli.png
 modelDrawing: /products/uploads/fixed-trezorni-paneli-skica.png
 description: " "
