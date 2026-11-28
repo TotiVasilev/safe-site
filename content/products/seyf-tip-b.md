@@ -7,7 +7,7 @@ order: 20
 cardLabel: Степен V по EN 1143-1
 catalogDescription: |-
   Висок клас сейф със степен V на съпротивление по EN 1143-1.
-  Отговаря на наредба на БНБ №8121з-444 за сейфове.
+  Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
 descriptionBlocks:
   - kind: paragraph
     title: Описание
@@ -22,7 +22,7 @@ descriptionBlocks:
     text: |-
       Всички модели са сертифицирани със степен V на съпротивление по EN 1143-1.
 
-      Отговаря на наредба на БНБ №8121з-444 за сейфове.
+      Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
 models:
   - name: B-801
     height: "600"
@@ -141,7 +141,7 @@ attachments:
   - phrase: степен V на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
   - file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
-    phrase: БНБ №8121з-444
+    phrase: БНБ № 8121з-444
 image: /products/uploads/fixed-typea-main.png
 images:
   - /products/uploads/tipb-5-.png
