@@ -6,8 +6,8 @@ subcategory: svobodnostoyashti
 order: 30
 cardLabel: Степен VI по EN 1143-1
 catalogDescription: |-
-  Висок клас сейф с модели, сертифицирани до VI степен по EN 1143-1.
-  Отговаря на наредба на БНБ №8121з-444 за сейфове.
+  Висок клас сейф с модели, сертифицирани до степен VI по EN 1143-1.
+  Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
 descriptionBlocks:
   - kind: paragraph
     title: Описание
@@ -20,9 +20,9 @@ descriptionBlocks:
         изискванията на клиента.
   - kind: certification
     text: |-
-      Висок клас сейф с модели, сертифицирани до VI степен по EN 1143-1.
+      Висок клас сейф с модели, сертифицирани до степен VI по EN 1143-1.
 
-      Отговаря на наредба на БНБ №8121з-444 за сейфове.
+      Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
 models:
   - name: C-801
     height: "600"
@@ -138,8 +138,10 @@ models:
     weight: "1920"
 slug: seyf-tip-c
 attachments:
-  - phrase: БНБ №8121з-444
+  - phrase: БНБ № 8121з-444
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+  - phrase: степен VI по EN 1143-1
+    file: /products/uploads/seyf-tip-c.png
 image: /products/uploads/fixed-typea-main.png
 images:
   - /products/uploads/tipb-2-.png
