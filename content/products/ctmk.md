@@ -5,13 +5,15 @@ category: seyfove
 subcategory: stenni
 order: 20
 cardLabel: ""
-catalogDescription: Стенен сейф с категория и електронна или механична кодова
-  брава клас A по EN 1300.
+catalogDescription: Стенен сейф със степен II на съпротивление и електронна или
+  механична кодова брава от клас A по EN 1300
 descriptionBlocks:
   - kind: features
     items:
       - Цветове и допълнителни защити се договарят според индивидуалните
         изисквания на клиента.
+    text: Заключване с една механична брава клас А по EN 1300.
+    title: Описание
   - kind: certification
     title: Сертификация и съответствие
     items: []
@@ -20,7 +22,6 @@ descriptionBlocks:
       БДС ЕN 1143-1. 
 
 
-      Заключване с една механична брава клас А по EN 1300.
 
 models:
   - name: CTMK-1
