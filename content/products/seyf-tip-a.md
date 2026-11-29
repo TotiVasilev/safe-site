@@ -81,6 +81,8 @@ attachments:
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
   - phrase: степен IV на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-ç.png
+  - phrase: resistance grade IV under EN 1143-1
+    file: /products/uploads/safe-type-ç.png
 image: /products/uploads/fixed-typea-main.png
 images:
   - /products/uploads/typea-2-.png
