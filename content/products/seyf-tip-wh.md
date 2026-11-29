@@ -58,6 +58,10 @@ attachments:
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
   - phrase: БНБ № 8121з-444
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+  - phrase: resistance grade V under BDS EN 1143-1
+    file: /products/uploads/safe-type-b.png
+  - phrase: resistance grade V
+    file: /products/uploads/safe-type-b.png
 image: /products/uploads/main-tipwh.png
 images: []
 modelDrawing: /products/uploads/fixed-typ-wh-skica.png
