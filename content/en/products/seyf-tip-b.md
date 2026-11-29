@@ -1,5 +1,5 @@
 ---
-title: Type B Safe
+title: Type B
 urlSlug: seyf-tip-b
 category: seyfove
 subcategory: svobodnostoyashti
