@@ -40,6 +40,8 @@ attachments:
     file: /products/uploads/äñ»«º¿γñ¡-ßñ⌐σ-γ¿»-dc.png
   - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+  - phrase: BDS EN 1143-2
+    file: /products/uploads/deposit-safe-type-dc.png
 image: /products/uploads/typ-multiseyf.png
 images:
   - /products/uploads/typ-multiseyf-2-.png
