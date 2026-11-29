@@ -36,6 +36,10 @@ attachments:
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
   - phrase: степен V на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
+  - phrase: Grade V
+    file: /products/uploads/safe-type-b.png
+  - phrase: resistance grade V requirements under EN 1143-1
+    file: /products/uploads/safe-type-b.png
 image: /products/uploads/main-typ-dt.png
 modelDrawing: /products/uploads/fixed-typ-dt-skica.png
 description: Сейфът е предназначен за съхранение на пари и документи в малки
