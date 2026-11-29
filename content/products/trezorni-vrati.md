@@ -53,6 +53,10 @@ attachments:
     file: /products/uploads/æαñº«α¡á-óαáγá-¼«ññ½-320.png
   - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+  - phrase: BDS EN 1143-1
+    file: /products/uploads/strongroom-door-model-320.png
+  - phrase: resistance grade VII under EN 1143-1
+    file: /products/uploads/strongroom-door-model-320.png
 image: /products/uploads/trezorni-vrati.png
 modelDrawing: /products/uploads/fixed-trezorni-vrati-skica.png
 description: "\ \n"
