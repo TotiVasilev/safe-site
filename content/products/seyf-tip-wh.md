@@ -1,5 +1,5 @@
 ---
-title: Сейф Тип WH
+title: Тип WH
 urlSlug: tip-wh
 category: seyfove
 subcategory: svobodnostoyashti
