@@ -490,12 +490,12 @@ collections:
       name: heroTitle
       widget: text
       required: true
-    - label: Снимки на началния екран (слайдшоу)
+    - label: Снимки на началния екран (мобилно слайдшоу)
       name: heroSlides
       widget: list
       required: false
       summary: '{{fields.alt}}'
-      hint: Добавяйте, премахвайте и пренареждайте снимките. Смяната е автоматична на всеки 3 секунди.
+      hint: Снимки само за мобилни устройства и таблети. Смяната е автоматична на всеки 3 секунди.
       fields:
       - label: Снимка
         name: image
@@ -505,11 +505,11 @@ collections:
         name: alt
         widget: string
         required: false
-    - label: Снимка за начален екран (мобилна версия)
-      name: mobileHeroImage
+    - label: Снимка за начален екран (десктоп версия)
+      name: heroBackground
       widget: image
       required: false
-      hint: Една статична снимка за мобилния начален екран. Ако не е избрана, се запазва текущата първа снимка от слайдшоуто.
+      hint: Една статична фонова снимка за десктоп. Ако е празно, се използва досегашният фон.
     - label: Описание
       name: heroDescription
       widget: text
@@ -801,7 +801,7 @@ collections:
     - label: Име на модела
       name: name
       widget: string
-      hint: 'Идентификатор за съпоставяне с BG модел. Не го променяйте при превод.'
+      hint: 'Английско име за показване. Не променя идентификатора, URL адреса или техническите данни на BG модела. Запазете същия ред на моделите.'
     - label: Описание на модела
       name: description
       widget: text
@@ -1068,12 +1068,12 @@ collections:
       name: heroTitle
       widget: text
       required: true
-    - label: Снимки на началния екран (слайдшоу)
+    - label: Снимки на началния екран (мобилно слайдшоу)
       name: heroSlides
       widget: list
       required: false
       summary: '{{fields.alt}}'
-      hint: Добавяйте, премахвайте и пренареждайте снимките. Смяната е автоматична на всеки 3 секунди.
+      hint: Снимки само за мобилни устройства и таблети. Смяната е автоматична на всеки 3 секунди.
       fields:
       - label: Снимка
         name: image
@@ -1083,11 +1083,11 @@ collections:
         name: alt
         widget: string
         required: false
-    - label: Снимка за начален екран (мобилна версия)
-      name: mobileHeroImage
+    - label: Снимка за начален екран (десктоп версия)
+      name: heroBackground
       widget: image
       required: false
-      hint: Една статична снимка за мобилния начален екран. Ако не е избрана, се запазва текущата първа снимка от слайдшоуто.
+      hint: Една статична фонова снимка за десктоп. Ако е празно, се използва досегашният фон.
     - label: Описание
       name: heroDescription
       widget: text

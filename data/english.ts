@@ -60,7 +60,8 @@ function localizeProduct(product: ProductFamily): ProductFamily {
       const translatedBlocks = (translated as Record<string, unknown>).descriptionBlocks;
       return {
         ...model,
-        // Model identity comes from the BG record; names also serve as stable model IDs.
+        // Preserve the BG model identity and URLs; the English name is display-only.
+        ...(typeof (translated as Record<string, unknown>).name === "string" && ((translated as Record<string, unknown>).name as string).trim() ? { displayName: ((translated as Record<string, unknown>).name as string).trim() } : {}),
 
         ...(typeof description === "string" ? { description } : {}),
         ...(Array.isArray(translatedBlocks) ? { descriptionBlocks: translatedBlocks as typeof model.descriptionBlocks } : {}),

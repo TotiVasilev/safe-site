@@ -14,7 +14,7 @@ export default function Home(){
  return <main className="blue-site">
   <Script src="/admin/homepage-bridge.js" strategy="afterInteractive"/>
   <KineticMotion/>
-  <section className="b-hero">
+  <section className="b-hero" data-cms-field="heroBackground" style={{ "--desktop-hero-image": h.heroBackground?.trim() ? `url(${JSON.stringify(h.heroBackground.trim())})` : undefined } as React.CSSProperties}>
    <div className="b-hero-grain" aria-hidden="true"/>
    <div className="b-shell">
     <div className="b-hero-kicker"><span className="b-blue-dot"/> ТЕТРАЕДЪР <span className="b-hero-kicker-right">ИНЖЕНЕРНА СИГУРНОСТ / БЪЛГАРИЯ</span></div>

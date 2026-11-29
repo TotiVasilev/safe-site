@@ -85,7 +85,7 @@ export default async function ModelPage({
           <span>/</span>
 
           <span className="text-black">
-            {model.name}
+            {model.displayName || model.name}
           </span>
         </div>
 
@@ -93,7 +93,7 @@ export default async function ModelPage({
           <div className="aspect-square overflow-hidden rounded-3xl bg-neutral-100">
             <div className="flex h-full items-center justify-center">
               <span className="text-xs uppercase tracking-[0.3em] text-black/20">
-                {model.name}
+                {model.displayName || model.name}
               </span>
             </div>
           </div>
@@ -108,12 +108,12 @@ export default async function ModelPage({
             </p>
 
             <h1 className="mt-3 text-5xl font-medium tracking-tight sm:text-6xl">
-              {model.name}
+              {model.displayName || model.name}
             </h1>
 
             <p className="mt-7 max-w-xl text-lg leading-8 text-black/60">
               Technical specifications and information for model{" "}
-              {model.name}.
+              {model.displayName || model.name}.
             </p>
           </div>
         </section>
@@ -202,7 +202,7 @@ export default async function ModelPage({
           </div>
         </section>
 
-        <ProductContact productName={`${product.name} — ${model.name}`} variant="model" locale="en" />
+        <ProductContact productName={`${product.name} — ${model.displayName || model.name}`} variant="model" locale="en" />
 
         <div className="mt-16">
           <Link

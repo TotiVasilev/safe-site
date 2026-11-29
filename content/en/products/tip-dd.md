@@ -16,7 +16,7 @@ descriptionBlocks:
       rooms.
 
 
-      The safe features two doors, with the outer covering door fitted with at least two Class B locks in accordance with EN 1300.
+      The safe features two doors, with the outer door fitted with at least two Class B locks in accordance with EN 1300.
   - kind: features
     title: Configuration options
     items:
@@ -44,7 +44,7 @@ description: >-
   The safe is designed for small bank branches without dedicated vault rooms.
 
 
-  The safe features two doors, with the outer covering door fitted with at least two Class B locks in accordance with EN 1300.
+  The safe features two doors, with the outer door fitted with at least two Class B locks in accordance with EN 1300.
 
 
   Additional locking options, colours and security features are available to suit customer requirements.

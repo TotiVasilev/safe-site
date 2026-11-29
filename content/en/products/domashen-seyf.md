@@ -11,7 +11,7 @@ images:
   - /products/uploads/domashen-seyf-2-.png
 modelDrawing: /products/uploads/fixed-domashen-seyf-skica.png
 models:
-  - name: Home safe
+  - name: Home Safe
     height: "350"
     width: "450"
     depth: "350"

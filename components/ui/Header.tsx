@@ -227,8 +227,8 @@ export default function Header({ contact }: { contact: {phone:string;email:strin
             type="button"
             aria-label={
               menuOpen
-                ? "Затвори менюто"
-                : "Отвори менюто"
+                ? (english ? "Close menu" : "Затвори менюто")
+                : (english ? "Open menu" : "Отвори менюто")
             }
             aria-expanded={
               menuOpen
@@ -280,7 +280,7 @@ export default function Header({ contact }: { contact: {phone:string;email:strin
                   "/"
                 )}
               >
-                Начало
+                {english ? "Home" : "Начало"}
               </Link>
 
               <Link
@@ -292,7 +292,7 @@ export default function Header({ contact }: { contact: {phone:string;email:strin
                   "/produkti"
                 )}
               >
-                Продукти
+                {english ? "Products" : "Продукти"}
               </Link>
 
               <Link
@@ -304,7 +304,7 @@ export default function Header({ contact }: { contact: {phone:string;email:strin
                   "/uslugi"
                 )}
               >
-                Услуги и Сервиз
+                {english ? "Services & Support" : "Услуги и Сервиз"}
               </Link>
 
               {(contact.phone || contact.email) && <div className="mt-4 flex flex-col gap-2 border-t border-black/10 px-4 pt-4 text-sm text-black/60">
@@ -324,7 +324,7 @@ export default function Header({ contact }: { contact: {phone:string;email:strin
       {menuOpen && (
         <button
           type="button"
-          aria-label="Затвори менюто"
+          aria-label={english ? "Close menu" : "Затвори менюто"}
           onClick={closeMenu}
           onTouchMove={closeMenu}
           className="fixed inset-x-0 bottom-0 top-16 sm:top-20 z-[90] bg-black/[0.04] xl:hidden"

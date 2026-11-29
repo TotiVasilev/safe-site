@@ -699,7 +699,7 @@
 @media (min-width: 1024px) {
   .blue-site .b-hero {
     background-color:#07111f;
-    background-image:url('/hero/vault-desktop-background.webp');
+    background-image:var(--desktop-hero-image, url('/hero/vault-desktop-background.webp'));
     background-position:right center;
     background-repeat:no-repeat;
     background-size:cover;
@@ -734,7 +734,7 @@
     display: flex;
     flex-direction: column;
     background-color: #07111f;
-    background-image: url('/hero/vault-desktop-background.webp');
+    background-image: var(--desktop-hero-image, url('/hero/vault-desktop-background.webp'));
     background-size: cover;
     background-position: right center;
     background-repeat: no-repeat;
@@ -852,18 +852,9 @@
   }
 }
 
-/* CMS-editable single mobile hero image; desktop slideshow remains unchanged. */
-.blue-site .b-stack-mobile-image { display: none; }
-@media (max-width: 600px) {
+/* Mobile/tablet uses the rotating CMS slides. The desktop hero has its own static background. */
+@media (min-width: 1024px) {
   .blue-site .b-stack-fade { display: none; }
-  .blue-site .b-stack-mobile-image {
-    display: block;
-    position: absolute;
-    inset: 0;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-  }
 }
 
 

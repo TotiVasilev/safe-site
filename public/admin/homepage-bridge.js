@@ -94,6 +94,15 @@
     Object.keys(values).forEach(function (key) {
       var value = values[key];
 
+      if (key === 'heroSlides') {
+        if (Array.isArray(value)) {
+          window.dispatchEvent(new CustomEvent('tetraedar:hero-slides', { detail: value.map(function (slide) {
+            return { image: imageURL(slide && slide.image), alt: slide && slide.alt };
+          }) }));
+        }
+        return;
+      }
+
       if (key === 'partners') {
         partnersUpdate(value);
         return;
@@ -101,9 +110,8 @@
 
       fields(key).forEach(function (el) {
         if (key === 'heroBackground') {
-          el.style.backgroundImage = value
-            ? 'url(' + JSON.stringify(imageURL(value)) + ')'
-            : 'none';
+          if (value) el.style.setProperty('--desktop-hero-image', 'url(' + JSON.stringify(imageURL(value)) + ')');
+          else el.style.removeProperty('--desktop-hero-image');
         } else if (key === 'heroTitle') {
           el.textContent = String(value == null ? '' : value);
           el.style.whiteSpace = 'pre-line';

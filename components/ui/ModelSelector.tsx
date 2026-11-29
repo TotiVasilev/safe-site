@@ -60,12 +60,12 @@ export default function ModelSelector({ models, drawing, productName, attachment
                 onClick={() => setSelected(index)}
                 className={`min-w-0 rounded-lg border px-1.5 py-2.5 text-center text-xs font-medium transition-colors ${selected === index ? "border-[#3f7edb] bg-[#3f7edb]/10 text-[#3f7edb]" : "border-black/10 bg-neutral-50 text-black/70 hover:border-black/25 hover:bg-neutral-100"}`}
               >
-                <span className="break-words">{item.name}</span>
+                <span className="break-words">{(en && item.displayName) || item.name}</span>
               </button>
             ))}
           </div>
           <div className="mt-7 flex items-center justify-between gap-2 border-b border-black/10 pb-4">
-            <h3 className="min-w-0 break-words text-lg font-medium">{t("Размери на", "Dimensions of")} {model.name}</h3>
+            <h3 className="min-w-0 break-words text-lg font-medium">{t("Размери на", "Dimensions of")} {(en && model.displayName) || model.name}</h3>
             <span className="shrink-0 text-xs text-black/40">mm</span>
           </div>
           {(model.description || Boolean(model.descriptionBlocks?.length)) && <div className="mt-4"><ProductDescriptionBlocks description={model.description || ""} blocks={model.descriptionBlocks} attachments={attachments} locale={locale} /></div>}

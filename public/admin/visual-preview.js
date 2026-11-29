@@ -168,10 +168,11 @@
 
     if (!doc || !doc.querySelector("[data-cms-field]")) return;
 
-    var mobileHero = doc.querySelector('[data-cms-field="mobileHeroImage"]');
-    if (mobileHero) {
-      var image = previewMediaUrl(values.mobileHeroImage);
-      if (image) mobileHero.style.backgroundImage = "url(" + JSON.stringify(image) + ")";
+    if (Array.isArray(values.heroSlides) && doc.defaultView) {
+      var slides = values.heroSlides.map(function (slide) {
+        return { image: previewMediaUrl(slide && slide.image), alt: slide && slide.alt };
+      });
+      doc.defaultView.dispatchEvent(new doc.defaultView.CustomEvent("tetraedar:hero-slides", { detail: slides }));
     }
 
     Object.keys(values).forEach(function (key) {
@@ -181,10 +182,9 @@
 
       if (key === "heroBackground") {
         self.targets(key).forEach(function (node) {
-          if (value) {
-            node.style.backgroundImage =
-              "url(" + JSON.stringify(String(value)) + ")";
-          }
+          var image = previewMediaUrl(value);
+          if (image) node.style.setProperty("--desktop-hero-image", "url(" + JSON.stringify(image) + ")");
+          else node.style.removeProperty("--desktop-hero-image");
         });
         return;
       }
@@ -227,6 +227,9 @@
     });
 
     if (!field) return;
+
+    if (field === "heroBackground" && this.previewDevice === "mobile") this.setPreviewDevice("desktop");
+    if (field === "heroSlides" && this.previewDevice === "desktop") this.setPreviewDevice("mobile");
 
     var targets = this.targets(field);
     function visibleTarget(node) {

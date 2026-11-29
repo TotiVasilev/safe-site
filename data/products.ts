@@ -1,6 +1,8 @@
 export type ProductModel = {
 
   name: string;
+  /** Localised display label only; name remains the stable model identity. */
+  displayName?: string;
   image?: string;
   description?: string;
   descriptionBlocks?: ProductDescriptionBlock[];

@@ -28,7 +28,7 @@ descriptionBlocks:
   - kind: certification
     title: Certification and compliance
     text: |-
-      Model 320 achieved resistance grade VII under EN 1143-1.
+      Model 320 meets the requirements for resistance grade VII under EN 1143-1.
 
       Complies with the BNB regulation governing vault rooms.
 models:
@@ -63,7 +63,7 @@ description: >-
   Additional locking options, colours and security features are available to suit customer requirements.
 
 
-  Model 320 achieved resistance grade VII under EN 1143-1.
+  Model 320 meets the requirements for resistance grade VII under EN 1143-1.
 
 
   Complies with the BNB regulation governing vault rooms.
