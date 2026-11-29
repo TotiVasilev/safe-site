@@ -76,11 +76,7 @@ models:
     innerDepth: 496
     weight: 1150 kg
 slug: seyf-tip-a
-attachments:
-  - phrase: BNB Regulation No. 8121z-444
-    file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
-  - phrase: resistance grade IV under EN 1143-1
-    file: /products/uploads/safe-type-ç.png
+attachments: []
 image: /products/uploads/fixed-typea-main.png
 images:
   - /products/uploads/typea-2-.png
