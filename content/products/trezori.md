@@ -22,9 +22,7 @@ descriptionBlocks:
 lockItems: []
 models: []
 slug: trezori
-attachments:
-  - phrase: сертифицирани
-    file: /products/uploads/модулни-панели-e-chb.png
+attachments: []
 image: /products/uploads/main-trezor.png
 description: " "
 ---
