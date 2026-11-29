@@ -18,18 +18,16 @@ descriptionBlocks:
         to suit customer requirements.
   - kind: certification
     title: Certification and compliance
-    text: >-
-      Type T panels comply with BDS EN 1143-1 requirements for resistance grade
-      II.
-
-      Type E panels comply with BDS EN 1143-1 requirements for resistance grade V.
-
-      Type S panels comply with BDS EN 1143-1 requirements for resistance grade VI.
-
-      Type S II panels comply with BDS EN 1143-1 requirements for resistance grade IX.
-
-
-      The panels comply with the BNB regulation governing vault rooms.
+    text: The panels comply with the BNB regulation governing vault rooms.
+    items:
+      - Type T panels comply with BDS EN 1143-1 requirements for resistance
+        grade II.
+      - Type E panels comply with BDS EN 1143-1 requirements for resistance
+        grade V.
+      - Type S panels comply with BDS EN 1143-1 requirements for resistance
+        grade VI.
+      - Type S II panels comply with BDS EN 1143-1 requirements for resistance
+        grade IX.
 models:
   - name: Type T
     depth: "50"
