@@ -1,5 +1,5 @@
 ---
-title: Type WH Safe
+title: Type WH
 urlSlug: tip-wh
 category: seyfove
 subcategory: svobodnostoyashti
