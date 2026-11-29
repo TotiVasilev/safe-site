@@ -1,5 +1,5 @@
 ---
-title: Депозит Сейф Тип Чекмедже
+title: Тип Чекмедже
 urlSlug: depozit-seyf-chekmedzhe
 category: seyfove
 subcategory: depozitni-seyfove
