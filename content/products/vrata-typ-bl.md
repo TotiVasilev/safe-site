@@ -35,6 +35,8 @@ lockCollection: false
 attachments:
   - phrase: БДС EN 1627
     file: /products/uploads/éαáγá-¼ñγá½¡á-í½¿¡ñ¿αá¡á-γ¿»-bl-iv.png
+  - phrase: BDS EN 1627
+    file: /products/uploads/door-metal-armored-type-bl-iv.png
 image: /products/uploads/vrata-main.png
 images:
   - /products/uploads/vrata.png
