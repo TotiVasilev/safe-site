@@ -1,5 +1,5 @@
 ---
-title: Депозит Сейф Тип Люлка
+title: Тип Люлка
 urlSlug: depozit-seyf-lyulka
 category: seyfove
 subcategory: depozitni-seyfove
