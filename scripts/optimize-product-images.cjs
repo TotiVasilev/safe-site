@@ -89,4 +89,80 @@ async function main() {
   console.log('[images] Original files, diagrams, attachments and CMS paths remain untouched.');
 }
 
-main().catch((error) => { console.error('[images] Optimization failed:', error); process.exitCode = 1; });
+
+/**
+ * Clickable certificates need a separate, screen-sized preview rather than
+ * the gallery's thumbnail variants. Keep every original available unchanged.
+ */
+async function optimizeAttachmentPreviews() {
+  const matter = require('gray-matter');
+  const previewDir = path.join(root, 'public', 'products', 'attachment-previews');
+  const previewManifest = path.join(root, 'data', 'attachment-previews.json');
+  fs.mkdirSync(previewDir, { recursive: true });
+  const urls = new Set();
+  for (const folder of ['content/products', 'content/en/products']) {
+    const dir = path.join(root, folder);
+    if (!fs.existsSync(dir)) continue;
+    for (const filename of fs.readdirSync(dir)) {
+      if (!filename.endsWith('.md')) continue;
+      let data;
+      try {
+        data = matter(fs.readFileSync(path.join(dir, filename), 'utf8')).data;
+      } catch (error) {
+        console.warn('[attachment previews] Skipping unreadable metadata:', filename, error.message);
+        continue;
+      }
+      if (!Array.isArray(data.attachments)) continue;
+      for (const attachment of data.attachments) {
+        const url = typeof attachment?.file === 'string' ? attachment.file.trim() : '';
+        if (url.startsWith('/products/uploads/')) urls.add(url);
+      }
+    }
+  }
+  const previews = {};
+  const used = new Set();
+  for (const url of urls) {
+    try {
+      const pathname = url.split(/[?#]/)[0];
+      let filename = pathname.slice('/products/uploads/'.length);
+      if (!imageExtensions.has(path.extname(filename).toLowerCase())) continue;
+      // Only accept a single filename inside the CMS upload folder.
+      if (filename !== path.basename(filename) || filename.includes('\\')) continue;
+      let source = path.join(inputDir, filename);
+      if (!fs.existsSync(source)) {
+        filename = decodeURIComponent(filename);
+        if (filename !== path.basename(filename) || filename.includes('\\')) continue;
+        source = path.join(inputDir, filename);
+      }
+      if (!fs.existsSync(source) || !fs.statSync(source).isFile()) continue;
+      const content = fs.readFileSync(source);
+      // Version the transform so changing its parameters invalidates old previews.
+      const hash = crypto.createHash('sha256').update(content).digest('hex').slice(0, 20);
+      const name = hash + '-v1.webp';
+      const target = path.join(previewDir, name);
+      if (!fs.existsSync(target)) {
+        await sharp(content, { failOn: 'error' })
+          .rotate()
+          .resize({ width: 1800, height: 2400, fit: 'inside', withoutEnlargement: true })
+          .webp({ quality: 88, effort: 5, alphaQuality: 100 })
+          .toFile(target);
+      }
+      if (fs.statSync(target).size < content.length) {
+        previews[url] = '/products/attachment-previews/' + name;
+        used.add(name);
+      }
+    } catch (error) {
+      // An unreadable attachment must not prevent the website from deploying.
+      console.warn('[attachment previews] Original retained for', url, error.message);
+    }
+  }
+  for (const filename of fs.readdirSync(previewDir)) {
+    if (/^[a-f0-9]{20}-v1\.webp$/.test(filename) && !used.has(filename)) {
+      fs.rmSync(path.join(previewDir, filename));
+    }
+  }
+  fs.writeFileSync(previewManifest, JSON.stringify(previews, null, 2) + '\n');
+  console.log('[attachment previews] Generated preview mappings:', Object.keys(previews).length);
+}
+
+main().then(optimizeAttachmentPreviews).catch((error) => { console.error('[images] Optimization failed:', error); process.exitCode = 1; });
