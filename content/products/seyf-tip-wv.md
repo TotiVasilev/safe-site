@@ -1,5 +1,5 @@
 ---
-title: Сейф Тип WV
+title: Тип WV
 urlSlug: tip-wv
 category: seyfove
 subcategory: svobodnostoyashti
