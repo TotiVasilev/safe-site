@@ -1,5 +1,5 @@
 ---
-title: Сейф Тип A
+title: Тип A
 urlSlug: seyf-tip-a
 category: seyfove
 subcategory: svobodnostoyashti
