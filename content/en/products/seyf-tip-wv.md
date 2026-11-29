@@ -1,5 +1,5 @@
 ---
-title: Type WV Safe
+title: Type WV
 urlSlug: tip-wv
 category: seyfove
 subcategory: svobodnostoyashti
