@@ -1,5 +1,5 @@
 ---
-title: Сейф Тип C
+title: Тип C
 urlSlug: seyf-typ-c
 category: seyfove
 subcategory: svobodnostoyashti
