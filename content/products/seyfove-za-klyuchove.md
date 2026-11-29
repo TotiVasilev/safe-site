@@ -37,6 +37,8 @@ slug: seyfove-za-klyuchove
 attachments:
   - phrase: степен V на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
+  - phrase: resistance grade V under EN 1143-1
+    file: /products/uploads/safe-type-b.png
 image: /products/uploads/kluchove.png
 description: "    "
 ---
