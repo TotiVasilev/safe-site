@@ -1,5 +1,5 @@
 ---
-title: Type A Safe
+title: Type A
 urlSlug: seyf-tip-a
 category: seyfove
 subcategory: svobodnostoyashti
