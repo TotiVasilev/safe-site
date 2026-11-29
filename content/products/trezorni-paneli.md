@@ -51,6 +51,14 @@ attachments:
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
   - phrase: БДС EN 1143-1 за клас II на устойчивост
     file: /products/uploads/модулно-трезорно-помещение-тип-т.png
+  - phrase: BDS EN 1143-1 requirements for resistance grade II
+    file: /products/uploads/модулно-трезорно-помещение-тип-т.png
+  - phrase: BDS EN 1143-1 requirements for resistance grade V
+    file: /products/uploads/modular-elements-model-e-chb.png
+  - phrase: BDS EN 1143-1 requirements for resistance grade VI
+    file: /products/uploads/modular-strongroom-without-a-door-s-.png
+  - phrase: BDS EN 1143-1 requirements for resistance grade IX
+    file: /products/uploads/modular-strongroom-without-a-door-s-ii.png
 image: /products/uploads/main-trezorni-paneli.png
 modelDrawing: /products/uploads/fixed-trezorni-paneli-skica.png
 description: " "
