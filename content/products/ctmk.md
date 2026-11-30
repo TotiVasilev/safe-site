@@ -1,5 +1,5 @@
 ---
-title: Стенен Сейф Тип CTMK
+title: Тип CTMK
 urlSlug: ctmk
 category: seyfove
 subcategory: stenni
