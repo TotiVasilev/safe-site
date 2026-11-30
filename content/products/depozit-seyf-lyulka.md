@@ -1,9 +1,5 @@
 ---
-title: Тип Люлка
 urlSlug: depozit-seyf-lyulka
-category: seyfove
-subcategory: depozitni-seyfove
-order: 10
 catalogDescription: "За депозиране на пари и документи в неработно време, при
   липса на специално оборудвано помещение за нощен трезор. "
 descriptionBlocks:
@@ -27,29 +23,33 @@ descriptionBlocks:
     title: Сертификация и съответствие
     text: Вратата на сейфа се оборудва при стандартно изпълнение с две брави клас B
       по EN 1300.
+image: /products/uploads/main-typ-lulka.png
 models:
   - name: L-1
     height: "1700"
-    width: "700"
-    depth: "900"
-    innerHeight: "1100"
-    innerWidth: "562"
-    innerDepth: "696"
+    width: "600"
+    depth: "700"
+    innerHeight: "1440"
+    innerWidth: ""
+    innerDepth: ""
     weight: "1440"
   - name: L-2
     height: "1600"
-    width: "700"
-    depth: "800"
-    innerHeight: "1000"
-    innerWidth: "562"
-    innerDepth: "596"
+    width: "600"
+    depth: "700"
+    innerHeight: ""
+    innerWidth: ""
+    innerDepth: ""
     weight: "1350"
 slug: depozit-seyf-lyulka
-image: /products/uploads/main-typ-lulka.png
+title: Тип Люлка
+order: 10
 images:
   - /products/uploads/typ-lulka-2-.png
   - /products/uploads/typ-lulka-3-.png
   - /products/uploads/typ-lulka-4-.png
 modelDrawing: /products/uploads/fixed-typ-lulka-skica.png
 description: "  "
+category: seyfove
+subcategory: depozitni-seyfove
 ---
