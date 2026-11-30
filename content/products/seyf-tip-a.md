@@ -69,8 +69,8 @@ models:
     depth: 700
     innerHeight: 1222
     innerWidth: 662
-    innerDepth: 496
-    weight: 850 kg
+    innerDepth: "495"
+    weight: 890 kg
   - name: A-807
     height: 1800
     width: 800
