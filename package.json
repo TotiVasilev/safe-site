@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "prebuild": "npm run optimize:images",
+    "prebuild": "npm run optimize:images && node scripts/generate-share-preview.cjs",
     "optimize:images": "node scripts/optimize-product-images.cjs"
   },
   "dependencies": {

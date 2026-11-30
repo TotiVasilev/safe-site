@@ -23,6 +23,17 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "TETRAEDAR",
+  metadataBase: new URL("https://tetraedar.pages.dev"),
+  openGraph: {
+    title: "TETRAEDAR",
+    type: "website",
+    images: [{ url: "/branding/share-preview.png", width: 1200, height: 630, alt: "TETRAEDAR" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TETRAEDAR",
+    images: ["/branding/share-preview.png"],
+  },
   icons: {
   icon: [{ url: "/favicon.png?v=3", type: "image/png" }],
   shortcut: "/favicon.png?v=3",
