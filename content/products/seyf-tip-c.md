@@ -40,9 +40,9 @@ models:
     height: "700"
     width: "600"
     depth: "600"
-    innerHeight: "484"
-    innerWidth: "384"
-    innerDepth: "340"
+    innerHeight: "522"
+    innerWidth: "422"
+    innerDepth: "376"
     weight: "685"
   - name: C-803
     height: "800"
