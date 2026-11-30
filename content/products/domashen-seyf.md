@@ -1,9 +1,5 @@
 ---
-title: Домашен сейф
 urlSlug: domashen-seyf
-category: seyfove
-subcategory: domashen-seyf
-order: 10
 catalogDescription: |-
   Компактно решение за съхранение на лични ценности и документи.
   Отговаря на наредбата на БНБ за сейфове.
@@ -24,19 +20,23 @@ descriptionBlocks:
 image: /products/uploads/domashen-seyf.png
 images:
   - /products/uploads/domashen-seyf-2-.png
-modelDrawing: /products/uploads/fixed-domashen-seyf-skica.png
 models:
   - name: Домашен сейф
     height: "350"
     width: "450"
     depth: "350"
     innerHeight: "260"
-    innerWidth: "370"
-    innerDepth: "225"
+    innerWidth: ""
+    innerDepth: ""
     weight: "90"
 slug: domashen-seyf
+title: Домашен сейф
+order: 10
 attachments:
   - phrase: наредбата на БНБ
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
+modelDrawing: /products/uploads/fixed-domashen-seyf-skica.png
 description: " "
+category: seyfove
+subcategory: domashen-seyf
 ---
