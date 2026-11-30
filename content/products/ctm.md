@@ -1,5 +1,5 @@
 ---
-title: Стенен Сейф Тип CTM
+title: Тип CTM
 urlSlug: ctm
 category: seyfove
 subcategory: stenni
