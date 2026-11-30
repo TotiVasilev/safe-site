@@ -59,10 +59,10 @@ models:
     height: 1100
     width: 800
     depth: 700
-    innerHeight: 960
+    innerHeight: "962"
     innerWidth: 662
-    innerDepth: 496
-    weight: 705 kg
+    innerDepth: "495"
+    weight: 790 kg
   - name: A-806
     height: 1360
     width: 800
