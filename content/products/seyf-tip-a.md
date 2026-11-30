@@ -53,7 +53,7 @@ models:
     depth: 550
     innerHeight: 762
     innerWidth: 462
-    innerDepth: 346
+    innerDepth: "345"
     weight: 505 kg
   - name: A-805
     height: 1100
