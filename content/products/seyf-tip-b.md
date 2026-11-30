@@ -1,9 +1,6 @@
 ---
 title: Тип B
 urlSlug: seyf-tip-b
-category: seyfove
-subcategory: svobodnostoyashti
-order: 20
 cardLabel: Степен V по EN 1143-1
 catalogDescription: |-
   Висок клас сейф със степен V на съпротивление по EN 1143-1.
@@ -23,6 +20,13 @@ descriptionBlocks:
       Всички модели са сертифицирани със степен V на съпротивление по EN 1143-1.
 
       Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
+image: /products/uploads/fixed-typea-main.png
+images:
+  - /products/uploads/tipb-5-.png
+  - /products/uploads/tipb-2-.png
+  - /products/uploads/tipb-3-.png
+  - /products/uploads/tipb-4-.png
+  - /products/uploads/tipb-6-.png
 models:
   - name: B-801
     height: "600"
@@ -60,7 +64,7 @@ models:
     height: "1000"
     width: "700"
     depth: "650"
-    innerHeight: "922"
+    innerHeight: "822"
     innerWidth: "522"
     innerDepth: "426"
     weight: "710"
@@ -137,6 +141,7 @@ models:
     innerDepth: "476"
     weight: "1515"
 slug: seyf-tip-b
+order: 20
 attachments:
   - phrase: степен V на съпротивление по EN 1143-1
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
@@ -146,16 +151,11 @@ attachments:
     file: /products/uploads/safe-type-b.png
   - phrase: BNB Regulation No. 8121z-444
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
-image: /products/uploads/fixed-typea-main.png
-images:
-  - /products/uploads/tipb-5-.png
-  - /products/uploads/tipb-2-.png
-  - /products/uploads/tipb-3-.png
-  - /products/uploads/tipb-4-.png
-  - /products/uploads/tipb-6-.png
 modelDrawing: /products/uploads/fixed-typb-skica.png
 description: >-2
    и  Допълнително заключване, цветове и защитни мерки се предлагат според изискванията на клиента.
 
   Отговаря на наредба на БНБ №8121з-444 за сейфове.
+category: seyfove
+subcategory: svobodnostoyashti
 ---
