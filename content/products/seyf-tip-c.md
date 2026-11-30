@@ -1,9 +1,6 @@
 ---
 title: Тип C
 urlSlug: seyf-typ-c
-category: seyfove
-subcategory: svobodnostoyashti
-order: 30
 cardLabel: Степен VI по EN 1143-1
 catalogDescription: |-
   Висок клас сейф с модели, сертифицирани до степен VI по EN 1143-1.
@@ -23,14 +20,21 @@ descriptionBlocks:
       Висок клас сейф с модели, сертифицирани до степен VI по EN 1143-1.
 
       Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
+image: /products/uploads/fixed-typea-main.png
+images:
+  - /products/uploads/tipb-2-.png
+  - /products/uploads/tipb-5-.png
+  - /products/uploads/tipb-3-.png
+  - /products/uploads/tipb-4-.png
+  - /products/uploads/tipb-6-.png
 models:
   - name: C-801
     height: "600"
     width: "600"
     depth: "600"
-    innerHeight: "384"
-    innerWidth: "384"
-    innerDepth: "340"
+    innerHeight: "422"
+    innerWidth: "422"
+    innerDepth: "376"
     weight: "630"
   - name: C-802
     height: "700"
@@ -137,18 +141,14 @@ models:
     innerDepth: "440"
     weight: "1920"
 slug: seyf-tip-c
+order: 30
 attachments:
   - phrase: БНБ № 8121з-444
     file: https://www.bnb.bg/bnbweb/groups/public/documents/bnb_law/regulations_organizationand_bg.pdf#page=13
   - phrase: степен VI по EN 1143-1
     file: /products/uploads/seyf-tip-c.png
-image: /products/uploads/fixed-typea-main.png
-images:
-  - /products/uploads/tipb-2-.png
-  - /products/uploads/tipb-5-.png
-  - /products/uploads/tipb-3-.png
-  - /products/uploads/tipb-4-.png
-  - /products/uploads/tipb-6-.png
 modelDrawing: /products/uploads/fixed-typearazmeri-skica-1.png
 description: " "
+category: seyfove
+subcategory: svobodnostoyashti
 ---
