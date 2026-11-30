@@ -1,8 +1,6 @@
 ---
 title: Трезорни врати
 urlSlug: trezorni-vrati
-category: trezorni-resheniya
-order: 10
 cardLabel: Степен VII по EN 1143-1
 catalogDescription: >-
   Многослойни трезорни врати за банкови трезори и защитени помещения.
@@ -32,6 +30,7 @@ descriptionBlocks:
 
       Отговаря на наредбата на БНБ за трезорни помещения.
 
+image: /products/uploads/trezorni-vrati.png
 models:
   - name: "310"
     height: "2180"
@@ -45,7 +44,13 @@ models:
     depth: "360"
     weight: "1450"
     resistance: VII
+  - name: "300"
+    height: "2000"
+    width: "1000"
+    depth: "360"
+    weight: "1000"
 slug: trezorni-vrati
+order: 10
 attachments:
   - phrase: БДС EN 1143-1
     file: /products/uploads/æαñº«α¡á-óαáγá-¼«ññ½-320.png
@@ -57,7 +62,7 @@ attachments:
     file: /products/uploads/strongroom-door-model-320.png
   - phrase: resistance grade VII under EN 1143-1
     file: /products/uploads/strongroom-door-model-320.png
-image: /products/uploads/trezorni-vrati.png
 modelDrawing: /products/uploads/fixed-trezorni-vrati-skica.png
 description: "\ \n"
+category: trezorni-resheniya
 ---
