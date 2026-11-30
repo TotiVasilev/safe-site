@@ -77,8 +77,8 @@ models:
     depth: 700
     innerHeight: 1662
     innerWidth: 662
-    innerDepth: 496
-    weight: 1150 kg
+    innerDepth: "495"
+    weight: 1250 kg
 slug: seyf-tip-a
 order: 10
 attachments:
