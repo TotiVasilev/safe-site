@@ -128,17 +128,17 @@ models:
     height: "1800"
     width: "800"
     depth: "700"
-    innerHeight: "1584"
-    innerWidth: "584"
-    innerDepth: "440"
+    innerHeight: "1622"
+    innerWidth: "622"
+    innerDepth: "476"
     weight: "1760"
   - name: C-814
     height: "1900"
     width: "800"
     depth: "700"
-    innerHeight: "1684"
-    innerWidth: "584"
-    innerDepth: "440"
+    innerHeight: "1722"
+    innerWidth: "622"
+    innerDepth: "476"
     weight: "1920"
 slug: seyf-tip-c
 order: 30
