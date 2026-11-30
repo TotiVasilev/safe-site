@@ -1,9 +1,5 @@
 ---
-title: Тип Чекмедже
 urlSlug: depozit-seyf-chekmedzhe
-category: seyfove
-subcategory: depozitni-seyfove
-order: 20
 catalogDescription: "Предназначен за депозиране на пари и документи в работно и
   извънработно време. "
 descriptionBlocks:
@@ -27,29 +23,33 @@ descriptionBlocks:
     items: []
     text: Вратата на сейфа се оборудва при стандартно изпълнение с две брави клас В
       по EN 1300.
+image: /products/uploads/main-typ-chekmedje.png
 models:
   - name: SH-1
-    height: "1500"
-    width: "700"
+    height: "1200"
+    width: "600"
     depth: "800"
-    innerHeight: "1290"
-    innerWidth: "490"
-    innerDepth: "596"
-    weight: "1250"
+    innerHeight: "550"
+    innerWidth: ""
+    innerDepth: ""
+    weight: "655"
   - name: SH-2
-    height: "1600"
-    width: "700"
-    depth: "800"
-    innerHeight: "1390"
-    innerWidth: "490"
-    innerDepth: "596"
-    weight: "1350"
+    height: "1300"
+    width: "600"
+    depth: "550"
+    innerHeight: ""
+    innerWidth: ""
+    innerDepth: ""
+    weight: "750"
 slug: depozit-seyf-chekmedzhe
-image: /products/uploads/main-typ-chekmedje.png
+title: Тип Чекмедже
+order: 20
 images:
   - /products/uploads/typ-chekmedje.png
   - /products/uploads/typ-lulka-3-.png
   - /products/uploads/typ-lulka-2-.png
 modelDrawing: /products/uploads/fixed-typ-chekmedje-skica.png
 description: "   "
+category: seyfove
+subcategory: depozitni-seyfove
 ---
