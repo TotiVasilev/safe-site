@@ -28,7 +28,7 @@ models:
     innerWidth: Ширина на преграда за боеприпаси 120
     innerHeight: ""
   - depth: "300"
-    width: "00"
+    width: "400"
     height: "1600"
     name: 5PK
     innerDepth: ""
