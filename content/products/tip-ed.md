@@ -1,9 +1,6 @@
 ---
 title: Тип ED
 urlSlug: tip-ed
-category: seyfove
-subcategory: ednokrilni-trezorni-seyfove
-order: 10
 cardLabel: Степен V по EN 1143-1
 catalogDescription: |-
   Еднокрил сейф от категория V за малки банкови офиси.
@@ -27,6 +24,9 @@ descriptionBlocks:
       Сейфът притежава сертификат за степен V на съпротивление по EN 1143-1.
 
       Отговаря на наредбата на БНБ № 8121з-444 за сейфове.
+image: /products/uploads/typ-ed-3-.png
+images:
+  - /products/uploads/typ-ed-2-.png
 models:
   - name: ED1
     height: "1900"
@@ -34,7 +34,7 @@ models:
     depth: "650"
     innerHeight: "1722"
     innerWidth: "722"
-    innerDepth: "426"
+    innerDepth: "407"
     weight: "1800"
   - name: ED2
     height: "1800"
@@ -42,9 +42,10 @@ models:
     depth: "650"
     innerHeight: "1622"
     innerWidth: "722"
-    innerDepth: "426"
+    innerDepth: "407"
     weight: "1600"
 slug: tip-ed
+order: 10
 attachments:
   - phrase: категория V
     file: /products/uploads/æñ⌐σ-γ¿»-é.png
@@ -56,9 +57,6 @@ attachments:
     file: /products/uploads/safe-type-b.png
   - phrase: resistance grade V under EN 1143-1
     file: /products/uploads/safe-type-b.png
-image: /products/uploads/typ-ed-3-.png
-images:
-  - /products/uploads/typ-ed-2-.png
 modelDrawing: /products/uploads/fixed-typ-ed-skica.png
 description: >-
   Сейфа е предназначен за малки банкови офиси в които няма изградени специални
@@ -70,4 +68,6 @@ description: >-
 
 
   Отговаря на наредба на БНБ №8121з-444  за сейфове.
+category: seyfove
+subcategory: ednokrilni-trezorni-seyfove
 ---
