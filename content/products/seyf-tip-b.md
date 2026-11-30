@@ -72,7 +72,7 @@ models:
     height: "1100"
     width: "700"
     depth: "650"
-    innerHeight: "1022"
+    innerHeight: "922"
     innerWidth: "522"
     innerDepth: "426"
     weight: "780"
