@@ -45,7 +45,7 @@ models:
     depth: 550
     innerHeight: 612
     innerWidth: 362
-    innerDepth: 346
+    innerDepth: "345"
     weight: 390 kg
   - name: A-804
     height: 900
