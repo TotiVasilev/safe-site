@@ -29,6 +29,15 @@ export default function ModelSelector({ models, drawing, productName, attachment
   const legacyInternal = parseDimensions(model.internalDimensions);
   const external = [model.height || legacyExternal[0], model.width || legacyExternal[1], model.depth || legacyExternal[2]];
   const internal = [model.innerHeight || legacyInternal[0], model.innerWidth || legacyInternal[1], model.innerDepth || legacyInternal[2]];
+  const standardMeasurements = [
+    [t("Височина H", "Height H"), external[0], t("Външен размер", "External dimension")],
+    [t("Ширина B", "Width B"), external[1], t("Външен размер", "External dimension")],
+    [t("Дълбочина L", "Depth L"), external[2], t("Външен размер", "External dimension")],
+    [t("Височина H₁", "Height H₁"), internal[0], t("Вътрешен размер", "Internal dimension")],
+    [t("Ширина B₁", "Width B₁"), internal[1], t("Вътрешен размер", "Internal dimension")],
+    [t("Дълбочина L₁", "Depth L₁"), internal[2], t("Вътрешен размер", "Internal dimension")],
+    ].filter(([, value]) => Boolean(value && value.trim() && value.trim() !== "—" && value.trim() !== "-"))
+    .map(([label, value, caption]) => ({ label, value, caption }));
   const custom = model.customMeasurements ?? [];
   const hasMeasurements = Boolean(custom.length || model.dimensions || model.internalDimensions || model.height || model.width || model.depth || model.innerHeight || model.innerWidth || model.innerDepth || model.weight || model.volume || model.resistance);
 
@@ -74,18 +83,7 @@ export default function ModelSelector({ models, drawing, productName, attachment
           {(model.description || Boolean(model.descriptionBlocks?.length)) && <div className="mt-4"><ProductDescriptionBlocks description={model.description || ""} blocks={model.descriptionBlocks} attachments={attachments} locale={locale} /></div>}
           {hasMeasurements ? (
             <>
-              <MeasurementCards items={[
-                ...[
-                  [t("Височина H", "Height H"), external[0], t("Външен размер", "External dimension")],
-                  [t("Ширина B", "Width B"), external[1], t("Външен размер", "External dimension")],
-                  [t("Дълбочина L", "Depth L"), external[2], t("Външен размер", "External dimension")],
-                  [t("Височина H₁", "Height H₁"), internal[0], t("Вътрешен размер", "Internal dimension")],
-                  [t("Ширина B₁", "Width B₁"), internal[1], t("Вътрешен размер", "Internal dimension")],
-                  [t("Дълбочина L₁", "Depth L₁"), internal[2], t("Вътрешен размер", "Internal dimension")],
-                ].filter(([, value]) => Boolean(value && value.trim() && value.trim() !== "—" && value.trim() !== "-"))
-                  .map(([label, value, caption]) => ({ label, value, caption })),
-                ...custom,
-              ]} />
+              <MeasurementCards items={[...standardMeasurements, ...custom]} standardCount={standardMeasurements.length} />
               {(model.weight || model.volume || model.resistance) && (
                 <dl className="mt-4 divide-y divide-black/10 rounded-xl border border-black/10 px-4">
                   {model.weight && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Маса", "Weight")}</dt><dd className="font-medium">{formatModelWeight(model.weight)}</dd></div>}

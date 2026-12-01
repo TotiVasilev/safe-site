@@ -30,19 +30,42 @@ export function formatModelWeight(value: string): string {
   return /^\d+(?:[.,]\d+)?$/.test(clean) ? clean + " kg" : clean;
 }
 
-export function measurementRows(items: CustomMeasurement[]): CustomMeasurement[][] {
-  const rows: CustomMeasurement[][] = [];
-  const long = (item: CustomMeasurement) =>
-    item.label.length > 18 || (item.value + (item.unit || "")).length > 15 ||
-    (item.caption || "").length > 30;
-  const veryLong = (item: CustomMeasurement) =>
-    item.label.length > 55 || item.value.length > 36 || (item.caption || "").length > 60;
-  for (let i = 0; i < items.length;) {
-    const next = items.slice(i, i + 3);
-    const wideAt = next.findIndex(veryLong);
-    const count = wideAt === 0 ? 1 : wideAt > 0 ? wideAt : next.some(long) ? Math.min(2, next.length) : next.length;
-    rows.push(items.slice(i, i + count));
-    i += count;
+// Each entry has a six-column span: normal = 2, wider = 3, full = 6.
+export type MeasurementSpan = 2 | 3 | 6;
+export type MeasurementFit = "normal" | "half" | "full";
+
+// Only custom cards that overflow at the normal width can initiate widening.
+// Unaffected rows (including incomplete rows) keep their original 1/3 widths.
+export function measurementSpans(fits: MeasurementFit[]): MeasurementSpan[] {
+  const spans: MeasurementSpan[] = [];
+  for (let i = 0; i < fits.length;) {
+    const row = fits.slice(i, i + 3);
+    const wideAt = row.findIndex((fit) => fit !== "normal");
+    if (wideAt < 0) {
+      spans.push(...row.map(() => 2 as const));
+      i += row.length;
+      continue;
+    }
+    if (wideAt === 2 || (wideAt === 1 && row[1] === "full")) {
+      // Finish the ordinary cards at their normal widths. The next wide
+      // card starts a fresh row (CSS grid uses non-dense auto placement).
+      spans.push(...row.slice(0, wideAt).map(() => 2 as const));
+      i += wideAt;
+      continue;
+    }
+    if (row[0] === "full" || row.length === 1) {
+      spans.push(6);
+      i++;
+      continue;
+    }
+    if (row[1] === "full") {
+      // A half-width overflow is paired only with another fitting card.
+      spans.push(6);
+      i++;
+      continue;
+    }
+    spans.push(3, 3);
+    i += 2;
   }
-  return rows;
+  return spans;
 }
