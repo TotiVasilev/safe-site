@@ -22,15 +22,13 @@ descriptionBlocks:
 models:
   - customSpecifications:
       - label: Каквото искаш
-        value: "111"
-        unit: g
+        value: "111 g"
     depth: "300"
     width: "400"
     height: "1500"
     customMeasurements:
       - label: Ширина на преграда за боеприпаси
-        value: "120"
-        unit: мм
+        value: "120 мм"
       - label: Ширина B₁
         value: "120"
         caption: Преграда за боеприпаси

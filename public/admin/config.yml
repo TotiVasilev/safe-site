@@ -275,8 +275,8 @@ collections:
       widget: list
       required: false
       collapsed: true
-      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
-      hint: "Самостоятелни характеристики за българската версия. Добавете толкова карти, колкото са необходими. Въведете отделно наименование, стойност и мерна единица; оставете единицата празна, ако не е приложима."
+      summary: "{{fields.label}}: {{fields.value}}"
+      hint: "Самостоятелни характеристики за българската версия. Добавете толкова карти, колкото са необходими. Въведете мерната единица направо в полето „Стойност“, ако е приложима."
       fields:
       - label: "Наименование"
         name: label
@@ -284,10 +284,6 @@ collections:
       - label: "Стойност"
         name: value
         widget: string
-      - label: "Мерна единица (напр. mm, cm, kg)"
-        name: unit
-        widget: string
-        required: false
       - label: "Пояснение (по избор)"
         name: caption
         widget: string
@@ -310,8 +306,8 @@ collections:
       widget: list
       required: false
       collapsed: true
-      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
-      hint: "Редове по цялата ширина под Маса, Обем и Клас на устойчивост. Редактират се отделно за българската версия. Оставете мерната единица празна, ако не е приложима."
+      summary: "{{fields.label}}: {{fields.value}}"
+      hint: "Редове по цялата ширина под Маса, Обем и Клас на устойчивост. Редактират се отделно за българската версия. Въведете мерната единица направо в полето „Стойност“, ако е приложима."
       fields:
       - label: "Наименование"
         name: label
@@ -319,10 +315,6 @@ collections:
       - label: "Стойност"
         name: value
         widget: string
-      - label: "Мерна единица (по избор)"
-        name: unit
-        widget: string
-        required: false
 - name: website
   label: Съдържание на сайта
   files:
@@ -892,8 +884,8 @@ collections:
       widget: list
       required: false
       collapsed: true
-      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
-      hint: "Independent English measurements. Add as many cards as needed. Use a separate label, value and unit; leave the unit blank for unitless values."
+      summary: "{{fields.label}}: {{fields.value}}"
+      hint: "Independent English measurements. Add as many cards as needed. Include the unit directly in Value when applicable."
       fields:
       - label: "Measurement label"
         name: label
@@ -901,10 +893,6 @@ collections:
       - label: "Value"
         name: value
         widget: string
-      - label: "Unit (e.g. mm, cm, kg)"
-        name: unit
-        widget: string
-        required: false
       - label: "Caption (optional)"
         name: caption
         widget: string
@@ -914,8 +902,8 @@ collections:
       widget: list
       required: false
       collapsed: true
-      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
-      hint: "Full-width rows below Weight, Volume and Resistance class. Edited independently for the English version. Leave the unit blank if it does not apply."
+      summary: "{{fields.label}}: {{fields.value}}"
+      hint: "Full-width rows below Weight, Volume and Resistance class. Edited independently for the English version. Include the unit directly in Value when applicable."
       fields:
       - label: "Specification label"
         name: label
@@ -923,10 +911,6 @@ collections:
       - label: "Value"
         name: value
         widget: string
-      - label: "Unit (optional)"
-        name: unit
-        widget: string
-        required: false
 
 - name: website_en
   label: Съдържание на сайта (EN)
