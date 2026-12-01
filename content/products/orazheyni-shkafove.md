@@ -20,7 +20,11 @@ descriptionBlocks:
       - Допълнително заключване, цветове и защитни мерки се предлагат според
         изискванията на клиента.
 models:
-  - depth: "300"
+  - customSpecifications:
+      - label: Каквото искаш
+        value: "111"
+        unit: g
+    depth: "300"
     width: "400"
     height: "1500"
     customMeasurements:
