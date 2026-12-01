@@ -78,7 +78,7 @@ export default function ModelSelector({ models, drawing, productName, attachment
           </div>
           <div className="mt-7 flex items-center justify-between gap-2 border-b border-black/10 pb-4">
             <h3 className="min-w-0 break-words text-lg font-medium">{t("Размери на", "Dimensions of")} {(en && model.displayName) || model.name}</h3>
-            <span className="shrink-0 text-xs text-black/40">{custom.length ? "H/B/L · mm" : "mm"}</span>
+            <span className="shrink-0 text-xs text-black/40">mm</span>
           </div>
           {(model.description || Boolean(model.descriptionBlocks?.length)) && <div className="mt-4"><ProductDescriptionBlocks description={model.description || ""} blocks={model.descriptionBlocks} attachments={attachments} locale={locale} /></div>}
           {hasMeasurements ? (
