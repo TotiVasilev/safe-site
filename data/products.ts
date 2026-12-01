@@ -1,3 +1,10 @@
+export type CustomMeasurement = {
+  label: string;
+  value: string;
+  unit?: string;
+  caption?: string;
+};
+
 export type ProductModel = {
 
   name: string;
@@ -14,6 +21,8 @@ export type ProductModel = {
   innerHeight?: string;
   innerWidth?: string;
   innerDepth?: string;
+  /** Authored independently in each language's model record. */
+  customMeasurements?: CustomMeasurement[];
 
   internalDimensions?: string;
 

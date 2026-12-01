@@ -1,5 +1,7 @@
 import Link from "next/link";
 import ProductContact from "@/components/ui/ProductContact";
+import MeasurementCards from "@/components/ui/MeasurementCards";
+import { formatModelWeight } from "@/data/model-measurements";
 import { notFound } from "next/navigation";
 import { getEnglishProducts } from "@/data/english";
 
@@ -129,6 +131,8 @@ export default async function ModelPage({
             </h2>
           </div>
 
+          <MeasurementCards items={model.customMeasurements ?? []} />
+          {(!model.customMeasurements?.length || model.dimensions || model.internalDimensions || model.volume || model.weight || model.resistance) && (
           <div className="mt-8 overflow-hidden rounded-2xl border border-black/10">
             {model.dimensions && (
               <div className="flex flex-col gap-2 border-b border-black/10 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
@@ -173,7 +177,7 @@ export default async function ModelPage({
                 </span>
 
                 <span className="font-medium">
-                  {model.weight}
+                  {formatModelWeight(model.weight)}
                 </span>
               </div>
             )}
@@ -190,7 +194,7 @@ export default async function ModelPage({
               </div>
             )}
 
-            {!model.dimensions &&
+            {!model.customMeasurements?.length && !model.dimensions &&
               !model.internalDimensions &&
               !model.volume &&
               !model.weight &&
@@ -200,6 +204,7 @@ export default async function ModelPage({
                 </div>
               )}
           </div>
+          )}
         </section>
 
         <ProductContact productName={`${product.name} — ${model.displayName || model.name}`} variant="model" locale="en" />

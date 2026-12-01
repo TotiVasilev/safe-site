@@ -270,10 +270,33 @@ collections:
       name: innerDepth
       widget: string
       required: false
-    - label: Тегло
+    - label: "Допълнителни размери и характеристики"
+      name: customMeasurements
+      widget: list
+      required: false
+      collapsed: true
+      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
+      hint: "Самостоятелни характеристики за българската версия. Добавете толкова карти, колкото са необходими. Въведете отделно наименование, стойност и мерна единица; оставете единицата празна, ако не е приложима."
+      fields:
+      - label: "Наименование"
+        name: label
+        widget: string
+      - label: "Стойност"
+        name: value
+        widget: string
+      - label: "Мерна единица (напр. mm, cm, kg)"
+        name: unit
+        widget: string
+        required: false
+      - label: "Пояснение (по избор)"
+        name: caption
+        widget: string
+        required: false
+    - label: Маса (kg)
       name: weight
       widget: string
       required: false
+      hint: Въведете стойност в килограми. При числова стойност kg се показва автоматично.
     - label: Обем
       name: volume
       widget: string
@@ -846,6 +869,28 @@ collections:
           label: Точка
           name: item
           widget: string
+    - label: "Custom measurements"
+      name: customMeasurements
+      widget: list
+      required: false
+      collapsed: true
+      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
+      hint: "Independent English measurements. Add as many cards as needed. Use a separate label, value and unit; leave the unit blank for unitless values."
+      fields:
+      - label: "Measurement label"
+        name: label
+        widget: string
+      - label: "Value"
+        name: value
+        widget: string
+      - label: "Unit (e.g. mm, cm, kg)"
+        name: unit
+        widget: string
+        required: false
+      - label: "Caption (optional)"
+        name: caption
+        widget: string
+        required: false
 
 - name: website_en
   label: Съдържание на сайта (EN)

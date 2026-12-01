@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { parseDescriptionBlocks } from "@/data/description-blocks";
+import { parseCustomMeasurements } from "@/data/model-measurements";
 import type { ProductCategory, ProductFamily } from "@/data/products";
 import type { Homepage } from "@/data/cms-homepage";
 import { getHomepage } from "@/data/cms-homepage";
@@ -55,11 +56,14 @@ function localizeProduct(product: ProductFamily): ProductFamily {
     // retaining the original model images, technical data, and ordering.
     models: product.models.map((model, index) => {
       const translated = Array.isArray(entry.models) ? entry.models[index] : undefined;
-      if (!translated || typeof translated !== "object") return model;
+      // Custom measurements never inherit from the Bulgarian record, even
+      // when the English model or its custom measurement list is absent.
+      if (!translated || typeof translated !== "object") return { ...model, customMeasurements: [] };
       const description = (translated as Record<string, unknown>).description;
       const translatedBlocks = (translated as Record<string, unknown>).descriptionBlocks;
       return {
         ...model,
+        customMeasurements: parseCustomMeasurements((translated as Record<string, unknown>).customMeasurements),
         // Preserve the BG model identity and URLs; the English name is display-only.
         ...(typeof (translated as Record<string, unknown>).name === "string" && ((translated as Record<string, unknown>).name as string).trim() ? { displayName: ((translated as Record<string, unknown>).name as string).trim() } : {}),
 

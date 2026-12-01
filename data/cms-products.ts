@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import { parseDescriptionBlocks } from "@/data/description-blocks";
+import { parseCustomMeasurements } from "@/data/model-measurements";
 import type {
   ProductCategory,
   ProductFamily,
@@ -65,6 +66,7 @@ function models(value: unknown): ProductModel[] {
       innerHeight: measurement(item.innerHeight) || undefined,
       innerWidth: measurement(item.innerWidth) || undefined,
       innerDepth: measurement(item.innerDepth) || undefined,
+      customMeasurements: parseCustomMeasurements(item.customMeasurements),
       internalDimensions: measurement(item.internalDimensions) || undefined,
       weight: measurement(item.weight) || undefined,
       volume: measurement(item.volume) || undefined,

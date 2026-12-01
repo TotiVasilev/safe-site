@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Image from "next/image";
 import ProductDescriptionBlocks from "@/components/ui/ProductDescriptionBlocks";
+import MeasurementCards from "@/components/ui/MeasurementCards";
+import { formatModelWeight } from "@/data/model-measurements";
 import type { ProductAttachment, ProductModel } from "@/data/products";
 
 type Props = { models: ProductModel[]; drawing?: string; productName: string; attachments?: ProductAttachment[]; locale?: "bg" | "en" };
@@ -27,7 +29,8 @@ export default function ModelSelector({ models, drawing, productName, attachment
   const legacyInternal = parseDimensions(model.internalDimensions);
   const external = [model.height || legacyExternal[0], model.width || legacyExternal[1], model.depth || legacyExternal[2]];
   const internal = [model.innerHeight || legacyInternal[0], model.innerWidth || legacyInternal[1], model.innerDepth || legacyInternal[2]];
-  const hasMeasurements = Boolean(model.dimensions || model.internalDimensions || model.height || model.width || model.depth || model.innerHeight || model.innerWidth || model.innerDepth || model.weight || model.volume || model.resistance);
+  const custom = model.customMeasurements ?? [];
+  const hasMeasurements = Boolean(custom.length || model.dimensions || model.internalDimensions || model.height || model.width || model.depth || model.innerHeight || model.innerWidth || model.innerDepth || model.weight || model.volume || model.resistance);
 
   return (
     <section className="mt-32" id="modeli">
@@ -66,13 +69,13 @@ export default function ModelSelector({ models, drawing, productName, attachment
           </div>
           <div className="mt-7 flex items-center justify-between gap-2 border-b border-black/10 pb-4">
             <h3 className="min-w-0 break-words text-lg font-medium">{t("Размери на", "Dimensions of")} {(en && model.displayName) || model.name}</h3>
-            <span className="shrink-0 text-xs text-black/40">mm</span>
+            <span className="shrink-0 text-xs text-black/40">{custom.length ? "H/B/L · mm" : "mm"}</span>
           </div>
           {(model.description || Boolean(model.descriptionBlocks?.length)) && <div className="mt-4"><ProductDescriptionBlocks description={model.description || ""} blocks={model.descriptionBlocks} attachments={attachments} locale={locale} /></div>}
           {hasMeasurements ? (
             <>
-              <dl className="mt-4 grid grid-cols-3 gap-2">
-                {[
+              <MeasurementCards items={[
+                ...[
                   [t("Височина H", "Height H"), external[0], t("Външен размер", "External dimension")],
                   [t("Ширина B", "Width B"), external[1], t("Външен размер", "External dimension")],
                   [t("Дълбочина L", "Depth L"), external[2], t("Външен размер", "External dimension")],
@@ -80,17 +83,12 @@ export default function ModelSelector({ models, drawing, productName, attachment
                   [t("Ширина B₁", "Width B₁"), internal[1], t("Вътрешен размер", "Internal dimension")],
                   [t("Дълбочина L₁", "Depth L₁"), internal[2], t("Вътрешен размер", "Internal dimension")],
                 ].filter(([, value]) => Boolean(value && value.trim() && value.trim() !== "—" && value.trim() !== "-"))
-                  .map(([label, value, caption]) => (
-                  <div key={label} className="min-w-0 rounded-xl bg-neutral-50 px-3 py-3">
-                    <dt className={`text-xs font-medium ${measurementLabelColor}`}>{label}</dt>
-                    <dd className="mt-1 break-words text-lg font-medium tabular-nums sm:text-xl">{value}</dd>
-                    <dd className={`text-xs font-medium ${measurementLabelColor}`}>{caption}</dd>
-                  </div>
-                ))}
-              </dl>
+                  .map(([label, value, caption]) => ({ label, value, caption })),
+                ...custom,
+              ]} />
               {(model.weight || model.volume || model.resistance) && (
                 <dl className="mt-4 divide-y divide-black/10 rounded-xl border border-black/10 px-4">
-                  {model.weight && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Маса", "Weight")}</dt><dd className="font-medium">{model.weight}</dd></div>}
+                  {model.weight && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Маса", "Weight")}</dt><dd className="font-medium">{formatModelWeight(model.weight)}</dd></div>}
                   {model.volume && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Обем", "Volume")}</dt><dd className="font-medium">{model.volume}</dd></div>}
                   {model.resistance && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Клас на устойчивост", "Resistance class")}</dt><dd className="font-medium">{model.resistance}</dd></div>}
                 </dl>
