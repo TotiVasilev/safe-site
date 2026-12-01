@@ -29,10 +29,11 @@ models:
         unit: мм
       - label: Ширина B₁
         value: "120"
+        caption: Преграда за боеприпаси
     name: 5P
     innerWidth: ""
     weight: "95"
-    resistance: Преграда за боеприпаси
+    resistance: ""
     description: Тип 5P за съхранение на 5 бр. пушки с вертикална преграда,
       формираща пространство от 5 отделения за съхранение на боеприпаси.
     innerHeight: ""
