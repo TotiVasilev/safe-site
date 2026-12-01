@@ -132,7 +132,7 @@ export default async function ModelPage({
           </div>
 
           <MeasurementCards items={model.customMeasurements ?? []} />
-          {(!model.customMeasurements?.length || model.dimensions || model.internalDimensions || model.volume || model.weight || model.resistance) && (
+          {(!model.customMeasurements?.length || model.dimensions || model.internalDimensions || model.volume || model.weight || model.resistance || Boolean(model.customSpecifications?.length)) && (
           <div className="mt-8 overflow-hidden rounded-2xl border border-black/10">
             {model.dimensions && (
               <div className="flex flex-col gap-2 border-b border-black/10 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
@@ -194,7 +194,14 @@ export default async function ModelPage({
               </div>
             )}
 
-            {!model.customMeasurements?.length && !model.dimensions &&
+            {(model.customSpecifications ?? []).map((item, index) => (
+              <div key={index} className="flex flex-col gap-2 border-t border-black/10 px-6 py-5 first:border-t-0 sm:flex-row sm:items-baseline sm:justify-between">
+                <span className="min-w-0 [overflow-wrap:anywhere] text-black/50">{item.label}</span>
+                <span className="min-w-0 font-medium [overflow-wrap:anywhere] sm:text-right">{item.value}{item.unit && <> {item.unit}</>}</span>
+              </div>
+            ))}
+
+            {!model.customSpecifications?.length && !model.customMeasurements?.length && !model.dimensions &&
               !model.internalDimensions &&
               !model.volume &&
               !model.weight &&

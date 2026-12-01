@@ -305,6 +305,24 @@ collections:
       name: resistance
       widget: string
       required: false
+    - label: "Допълнителни технически характеристики (редове)"
+      name: customSpecifications
+      widget: list
+      required: false
+      collapsed: true
+      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
+      hint: "Редове по цялата ширина под Маса, Обем и Клас на устойчивост. Редактират се отделно за българската версия. Оставете мерната единица празна, ако не е приложима."
+      fields:
+      - label: "Наименование"
+        name: label
+        widget: string
+      - label: "Стойност"
+        name: value
+        widget: string
+      - label: "Мерна единица (по избор)"
+        name: unit
+        widget: string
+        required: false
 - name: website
   label: Съдържание на сайта
   files:
@@ -889,6 +907,24 @@ collections:
         required: false
       - label: "Caption (optional)"
         name: caption
+        widget: string
+        required: false
+    - label: "Custom specification rows"
+      name: customSpecifications
+      widget: list
+      required: false
+      collapsed: true
+      summary: "{{fields.label}}: {{fields.value}} {{fields.unit}}"
+      hint: "Full-width rows below Weight, Volume and Resistance class. Edited independently for the English version. Leave the unit blank if it does not apply."
+      fields:
+      - label: "Specification label"
+        name: label
+        widget: string
+      - label: "Value"
+        name: value
+        widget: string
+      - label: "Unit (optional)"
+        name: unit
         widget: string
         required: false
 

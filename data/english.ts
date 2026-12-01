@@ -58,12 +58,13 @@ function localizeProduct(product: ProductFamily): ProductFamily {
       const translated = Array.isArray(entry.models) ? entry.models[index] : undefined;
       // Custom measurements never inherit from the Bulgarian record, even
       // when the English model or its custom measurement list is absent.
-      if (!translated || typeof translated !== "object") return { ...model, customMeasurements: [] };
+      if (!translated || typeof translated !== "object") return { ...model, customMeasurements: [], customSpecifications: [] };
       const description = (translated as Record<string, unknown>).description;
       const translatedBlocks = (translated as Record<string, unknown>).descriptionBlocks;
       return {
         ...model,
         customMeasurements: parseCustomMeasurements((translated as Record<string, unknown>).customMeasurements),
+        customSpecifications: parseCustomMeasurements((translated as Record<string, unknown>).customSpecifications),
         // Preserve the BG model identity and URLs; the English name is display-only.
         ...(typeof (translated as Record<string, unknown>).name === "string" && ((translated as Record<string, unknown>).name as string).trim() ? { displayName: ((translated as Record<string, unknown>).name as string).trim() } : {}),
 

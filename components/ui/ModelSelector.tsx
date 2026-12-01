@@ -39,7 +39,8 @@ export default function ModelSelector({ models, drawing, productName, attachment
     ].filter(([, value]) => Boolean(value && value.trim() && value.trim() !== "—" && value.trim() !== "-"))
     .map(([label, value, caption]) => ({ label, value, caption }));
   const custom = model.customMeasurements ?? [];
-  const hasMeasurements = Boolean(custom.length || model.dimensions || model.internalDimensions || model.height || model.width || model.depth || model.innerHeight || model.innerWidth || model.innerDepth || model.weight || model.volume || model.resistance);
+  const customSpecifications = model.customSpecifications ?? [];
+  const hasMeasurements = Boolean(custom.length || customSpecifications.length || model.dimensions || model.internalDimensions || model.height || model.width || model.depth || model.innerHeight || model.innerWidth || model.innerDepth || model.weight || model.volume || model.resistance);
 
   return (
     <section className="mt-32" id="modeli">
@@ -84,11 +85,17 @@ export default function ModelSelector({ models, drawing, productName, attachment
           {hasMeasurements ? (
             <>
               <MeasurementCards items={[...standardMeasurements, ...custom]} standardCount={standardMeasurements.length} />
-              {(model.weight || model.volume || model.resistance) && (
+              {(model.weight || model.volume || model.resistance || customSpecifications.length > 0) && (
                 <dl className="mt-4 divide-y divide-black/10 rounded-xl border border-black/10 px-4">
                   {model.weight && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Маса", "Weight")}</dt><dd className="font-medium">{formatModelWeight(model.weight)}</dd></div>}
                   {model.volume && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Обем", "Volume")}</dt><dd className="font-medium">{model.volume}</dd></div>}
                   {model.resistance && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Клас на устойчивост", "Resistance class")}</dt><dd className="font-medium">{model.resistance}</dd></div>}
+                  {customSpecifications.map((item, index) => (
+                    <div key={index} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3 text-sm">
+                      <dt className={`min-w-0 max-w-full flex-[1_1_40%] font-medium [overflow-wrap:anywhere] ${measurementLabelColor}`}>{item.label}</dt>
+                      <dd className="min-w-0 max-w-full flex-[0_1_auto] text-right font-medium [overflow-wrap:anywhere]">{item.value}{item.unit && <> {item.unit}</>}</dd>
+                    </div>
+                  ))}
                 </dl>
               )}
             </>

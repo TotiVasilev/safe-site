@@ -67,6 +67,7 @@ function models(value: unknown): ProductModel[] {
       innerWidth: measurement(item.innerWidth) || undefined,
       innerDepth: measurement(item.innerDepth) || undefined,
       customMeasurements: parseCustomMeasurements(item.customMeasurements),
+      customSpecifications: parseCustomMeasurements(item.customSpecifications),
       internalDimensions: measurement(item.internalDimensions) || undefined,
       weight: measurement(item.weight) || undefined,
       volume: measurement(item.volume) || undefined,

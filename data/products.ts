@@ -23,6 +23,8 @@ export type ProductModel = {
   innerDepth?: string;
   /** Authored independently in each language's model record. */
   customMeasurements?: CustomMeasurement[];
+  /** Locale-specific full-width specification rows, separate from measurement cards. */
+  customSpecifications?: Omit<CustomMeasurement, "caption">[];
 
   internalDimensions?: string;
 
