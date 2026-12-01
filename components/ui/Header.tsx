@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Phone, Mail, MapPin } from "lucide-react";
 import footerData from "@/content/site-footer.json";
+import { warmSafeScene } from "@/components/ui/services/safeSceneLoader";
 
 export default function Header({ contact }: { contact: {phone:string;email:string;address:string;locationLabel:string} }) {
   const pathname = usePathname();
@@ -198,6 +199,9 @@ export default function Header({ contact }: { contact: {phone:string;email:strin
 
             <Link
               href={`${localePrefix}/uslugi`}
+              onPointerEnter={warmSafeScene}
+              onPointerDown={warmSafeScene}
+              onFocus={warmSafeScene}
               className={desktopNavClass(
                 "/uslugi"
               )}
@@ -297,6 +301,9 @@ export default function Header({ contact }: { contact: {phone:string;email:strin
 
               <Link
                 href={`${localePrefix}/uslugi`}
+                onPointerEnter={warmSafeScene}
+                onPointerDown={warmSafeScene}
+                onFocus={warmSafeScene}
                 onClick={
                   closeMenu
                 }

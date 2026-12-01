@@ -1,11 +1,21 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import SafeScene from "@/components/ui/services/SafeScene";
+import { loadSafeScene } from "@/components/ui/services/safeSceneLoader";
 import { ShieldCheck, Wrench, RefreshCw, KeyRound, LockKeyhole, Settings, Hash, SlidersHorizontal, SearchCheck, LockOpen, CircleAlert, Shield, ClipboardList, MessageCircle } from "lucide-react";
 
 import servicesContent from "@/content/services.json";
+
+const SafeScene = lazy(loadSafeScene);
+const desktopQuery = "(min-width: 1024px)";
+function subscribeDesktop(listener: () => void) {
+  const query = window.matchMedia(desktopQuery);
+  query.addEventListener("change", listener);
+  return () => query.removeEventListener("change", listener);
+}
+function getDesktopSnapshot() { return window.matchMedia(desktopQuery).matches; }
+function getDesktopServerSnapshot() { return false; }
 
 const mobileServiceImage = (index: number) => {
   const key = `mobileImage${index + 1}` as keyof typeof servicesContent;
@@ -96,6 +106,7 @@ const mobileTextLayouts: MobileTextLayout[] = [
 ];
 
 export default function ServicesExperience({ englishContent }: { englishContent?: typeof servicesContent }) {
+  const desktop = useSyncExternalStore(subscribeDesktop, getDesktopSnapshot, getDesktopServerSnapshot);
   const [activeIndex, setActiveIndex] = useState(0);
   const [mobileDetail, setMobileDetail] = useState<number | null>(null);
   useEffect(() => {
@@ -405,11 +416,11 @@ export default function ServicesExperience({ englishContent }: { englishContent?
             }}
             className="absolute bottom-[5%] top-[5%] z-10 w-[47%]"
           >
-            <SafeScene
-              activeIndex={
-                activeIndex
-              }
-            />
+            {desktop && (
+              <Suspense fallback={null}>
+                <SafeScene activeIndex={activeIndex} />
+              </Suspense>
+            )}
           </motion.div>
 
           <AnimatePresence mode="wait">

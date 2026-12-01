@@ -1,12 +1,13 @@
 "use client";
 
-import { Environment, useGLTF } from "@react-three/drei";
+import { Environment, useEnvironment, useGLTF } from "@react-three/drei";
 import {
   Canvas,
   useFrame,
   useThree,
 } from "@react-three/fiber";
-import { useEffect, useMemo, useRef } from "react";
+import { Suspense, useEffect, useMemo, useRef } from "react";
+import { SAFE_MODEL_URL, studioEnvironment } from "./safeSceneAssets";
 import * as THREE from "three";
 
 type SafeSceneProps = {
@@ -20,6 +21,12 @@ type InternalProps = {
 };
 
 const ANIMATION_DURATION = 0.9;
+
+// Share Drei's loader cache between the intent preload and the actual scene.
+export function preloadSafeSceneAssets() {
+  useGLTF.preload(SAFE_MODEL_URL);
+  useEnvironment.preload(studioEnvironment);
+}
 
 function easeOutQuint(t: number) {
   return 1 - Math.pow(1 - t, 5);
@@ -114,7 +121,7 @@ function SafeModel({
   activeIndex,
   mobile,
 }: InternalProps) {
-  const { scene: importedScene } = useGLTF("/models/safe_model.glb");
+  const { scene: importedScene } = useGLTF(SAFE_MODEL_URL);
 
   // Clone the model so animation does not modify the shared GLTF cache.
   const model = useMemo(() => {
@@ -148,6 +155,9 @@ function SafeModel({
     }
     return copy;
   }, [importedScene]);
+
+  const invalidate = useThree((state) => state.invalidate);
+  const animationStartedAt = useRef<number | null>(null);
 
   const safeRef =
     useRef<THREE.Group>(null);
@@ -235,6 +245,8 @@ function SafeModel({
     }
 
     animationTime.current = 0;
+    animationStartedAt.current = null;
+    invalidate();
 
     startSafeRotation.current =
       safeRef.current.rotation.y;
@@ -392,9 +404,10 @@ function SafeModel({
     activeIndex,
     mobile,
     model,
+    invalidate,
   ]);
 
-  useFrame((_, delta) => {
+  useFrame(() => {
     if (
       !safeRef.current ||
       !doorRef.current ||
@@ -410,8 +423,10 @@ function SafeModel({
       return;
     }
 
-    animationTime.current +=
-      delta;
+    // Start the 0.9s clock on the first rendered frame, not after an idle period.
+    const now = performance.now();
+    animationStartedAt.current ??= now;
+    animationTime.current = (now - animationStartedAt.current) / 1000;
 
     const rawProgress =
       Math.min(
@@ -424,6 +439,7 @@ function SafeModel({
       easeOutQuint(
         rawProgress
       );
+    if (rawProgress < 1) invalidate();
 
     safeRef.current.position.lerpVectors(
       startPosition.current,
@@ -506,6 +522,8 @@ function CameraRig({
 }: InternalProps) {
   const { camera } =
     useThree();
+  const invalidate = useThree((state) => state.invalidate);
+  const animationStartedAt = useRef<number | null>(null);
 
   const animationTime =
     useRef(
@@ -560,6 +578,8 @@ function CameraRig({
   useEffect(() => {
     animationTime.current =
       0;
+    animationStartedAt.current = null;
+    invalidate();
 
     startPosition.current.copy(
       camera.position
@@ -660,9 +680,10 @@ function CameraRig({
     activeIndex,
     camera,
     mobile,
+    invalidate,
   ]);
 
-  useFrame((_, delta) => {
+  useFrame(() => {
     if (
       animationTime.current >=
       ANIMATION_DURATION
@@ -670,8 +691,10 @@ function CameraRig({
       return;
     }
 
-    animationTime.current +=
-      delta;
+    // Start the 0.9s clock on the first rendered frame, not after an idle period.
+    const now = performance.now();
+    animationStartedAt.current ??= now;
+    animationTime.current = (now - animationStartedAt.current) / 1000;
 
     const rawProgress =
       Math.min(
@@ -684,6 +707,7 @@ function CameraRig({
       easeOutQuint(
         rawProgress
       );
+    if (rawProgress < 1) invalidate();
 
     camera.position.lerpVectors(
       startPosition.current,
@@ -726,6 +750,7 @@ export default function SafeScene({
   return (
     <div className="h-full w-full">
       <Canvas
+        frameloop="demand"
         camera={{
           position: [
             5.5,
@@ -774,6 +799,7 @@ export default function SafeScene({
           intensity={0.15}
         />
 
+        <Suspense fallback={null}>
         <CameraRig
           activeIndex={
             activeIndex
@@ -789,9 +815,10 @@ export default function SafeScene({
         />
 
         <Environment
-          preset="studio"
+          {...studioEnvironment}
           environmentIntensity={0.22}
         />
+        </Suspense>
       </Canvas>
     </div>
   );
