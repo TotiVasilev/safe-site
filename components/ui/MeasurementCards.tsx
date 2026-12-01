@@ -22,9 +22,11 @@ function CardContents({ item }: { item: CustomMeasurement }) {
 export default function MeasurementCards({
   items,
   standardCount = 0,
+  fieldKeys,
 }: {
   items: CustomMeasurement[];
   standardCount?: number;
+  fieldKeys?: string[];
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const probeRef = useRef<HTMLDivElement>(null);
@@ -79,7 +81,7 @@ export default function MeasurementCards({
     <div ref={rootRef} className="relative mt-4">
       <dl className="grid grid-cols-6 gap-2" data-model-measurements="">
         {items.map((item, index) => (
-          <div key={index} className={`${cardClass} ${spanClass[spans[index] ?? 2]}`}>
+          <div key={index} data-cms-spec-field={fieldKeys?.[index]} className={`${cardClass} ${spanClass[spans[index] ?? 2]}`}>
             <CardContents item={item} />
           </div>
         ))}

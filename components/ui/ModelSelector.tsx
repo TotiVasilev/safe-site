@@ -3,17 +3,10 @@
 import { useState } from "react";
 import Image from "next/image";
 import ProductDescriptionBlocks from "@/components/ui/ProductDescriptionBlocks";
-import MeasurementCards from "@/components/ui/MeasurementCards";
-import { formatModelWeight } from "@/data/model-measurements";
+import ModelSpecifications from "@/components/ui/ModelSpecifications";
 import type { ProductAttachment, ProductModel } from "@/data/products";
 
 type Props = { models: ProductModel[]; drawing?: string; productName: string; attachments?: ProductAttachment[]; locale?: "bg" | "en" };
-
-function parseDimensions(value?: string) {
-  if (!value) return ["", "", ""];
-  const parts = value.split(/\s*[x×хХ;,/]\s*/i).map((part) => part.trim()).filter(Boolean);
-  return parts.length === 3 ? parts : [value, "", ""];
-}
 
 // Shared color for model headings and dimensions.
 const measurementLabelColor = "text-[#374151]";
@@ -25,22 +18,6 @@ export default function ModelSelector({ models, drawing, productName, attachment
   const model = models[selected];
   if (!model) return null;
 
-  const legacyExternal = parseDimensions(model.dimensions);
-  const legacyInternal = parseDimensions(model.internalDimensions);
-  const external = [model.height || legacyExternal[0], model.width || legacyExternal[1], model.depth || legacyExternal[2]];
-  const internal = [model.innerHeight || legacyInternal[0], model.innerWidth || legacyInternal[1], model.innerDepth || legacyInternal[2]];
-  const standardMeasurements = [
-    [t("Височина H", "Height H"), external[0], t("Външен размер", "External dimension")],
-    [t("Ширина B", "Width B"), external[1], t("Външен размер", "External dimension")],
-    [t("Дълбочина L", "Depth L"), external[2], t("Външен размер", "External dimension")],
-    [t("Височина H₁", "Height H₁"), internal[0], t("Вътрешен размер", "Internal dimension")],
-    [t("Ширина B₁", "Width B₁"), internal[1], t("Вътрешен размер", "Internal dimension")],
-    [t("Дълбочина L₁", "Depth L₁"), internal[2], t("Вътрешен размер", "Internal dimension")],
-    ].filter(([, value]) => Boolean(value && value.trim() && value.trim() !== "—" && value.trim() !== "-"))
-    .map(([label, value, caption]) => ({ label, value, caption }));
-  const custom = model.customMeasurements ?? [];
-  const customSpecifications = model.customSpecifications ?? [];
-  const hasMeasurements = Boolean(custom.length || customSpecifications.length || model.dimensions || model.internalDimensions || model.height || model.width || model.depth || model.innerHeight || model.innerWidth || model.innerDepth || model.weight || model.volume || model.resistance);
 
   return (
     <section className="mt-32" id="modeli">
@@ -77,31 +54,12 @@ export default function ModelSelector({ models, drawing, productName, attachment
               </button>
             ))}
           </div>
-          <div className="mt-7 flex items-center justify-between gap-2 border-b border-black/10 pb-4">
+          <div data-cms-model-heading="" className="mt-7 flex items-center justify-between gap-2 border-b border-black/10 pb-4">
             <h3 className="min-w-0 break-words text-lg font-medium">{t("Размери на", "Dimensions of")} {(en && model.displayName) || model.name}</h3>
             <span className="shrink-0 text-xs text-black/40">mm</span>
           </div>
           {(model.description || Boolean(model.descriptionBlocks?.length)) && <div className="mt-4"><ProductDescriptionBlocks description={model.description || ""} blocks={model.descriptionBlocks} attachments={attachments} locale={locale} /></div>}
-          {hasMeasurements ? (
-            <>
-              <MeasurementCards items={[...standardMeasurements, ...custom]} standardCount={standardMeasurements.length} />
-              {(model.weight || model.volume || model.resistance || customSpecifications.length > 0) && (
-                <dl className="mt-4 divide-y divide-black/10 rounded-xl border border-black/10 px-4">
-                  {model.weight && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Маса", "Weight")}</dt><dd className="font-medium">{formatModelWeight(model.weight)}</dd></div>}
-                  {model.volume && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Обем", "Volume")}</dt><dd className="font-medium">{model.volume}</dd></div>}
-                  {model.resistance && <div className="flex justify-between gap-4 py-3 text-sm"><dt className={`font-medium ${measurementLabelColor}`}>{t("Клас на устойчивост", "Resistance class")}</dt><dd className="font-medium">{model.resistance}</dd></div>}
-                  {customSpecifications.map((item, index) => (
-                    <div key={index} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3 text-sm">
-                      <dt className={`min-w-0 max-w-full flex-[1_1_40%] font-medium [overflow-wrap:anywhere] ${measurementLabelColor}`}>{item.label}</dt>
-                      <dd className="min-w-0 max-w-full flex-[0_1_auto] text-right font-medium [overflow-wrap:anywhere]">{item.value}{item.unit && <> {item.unit}</>}</dd>
-                    </div>
-                  ))}
-                </dl>
-              )}
-            </>
-          ) : (
-            <p className="mt-4 rounded-xl bg-neutral-50 p-5 text-sm leading-6 text-black/55">{t("Размерите за този модел все още не са въведени.", "Dimensions for this model have not been entered yet.")}</p>
-          )}
+          <ModelSpecifications model={model} modelIndex={selected} locale={locale} />
         </div>
       </div>
     </section>

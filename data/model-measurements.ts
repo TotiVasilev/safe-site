@@ -1,4 +1,4 @@
-import type { CustomMeasurement } from "@/data/products";
+import type { CustomMeasurement, ProductModel } from "@/data/products";
 
 function measurementText(value: unknown): string {
   return typeof value === "number" && Number.isFinite(value)
@@ -21,6 +21,26 @@ export function parseCustomMeasurements(raw: unknown): CustomMeasurement[] {
       caption: measurementText(item.caption) || undefined,
     }];
   });
+}
+
+// The preview mirrors the published model's locale rules: ordinary technical
+// data is authored in BG, while both custom lists belong to the current locale.
+export const standardMeasurementFields = ["height", "width", "depth", "innerHeight", "innerWidth", "innerDepth", "weight", "volume", "resistance"] as const;
+
+export function applySpecificationDraft(model: ProductModel, draft: Record<string, unknown>, locale: "bg" | "en"): ProductModel {
+  const next = {
+    ...model,
+    customMeasurements: parseCustomMeasurements(draft.customMeasurements),
+    customSpecifications: parseCustomMeasurements(draft.customSpecifications),
+  };
+  if (locale === "bg") {
+    for (const field of standardMeasurementFields) next[field] = measurementText(draft[field]) || undefined;
+    // Read legacy dimension strings from the draft, just like the content loader.
+    for (const field of ["dimensions", "internalDimensions"] as const) {
+      next[field] = measurementText(draft[field]) || undefined;
+    }
+  }
+  return next;
 }
 
 // Existing mass fields are in kg. Leave values with explicit units or notes

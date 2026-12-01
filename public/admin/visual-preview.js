@@ -598,7 +598,23 @@
         }
       }
     }
+    this.applySpecificationDraft(values);
     this.applyModelDraft(values);
+  };
+
+  ProductPreview.prototype.applySpecificationDraft = function (values) {
+    var doc = this.document();
+    if (!doc || !doc.defaultView || !doc.querySelector('#modeli') || !Array.isArray(values.models)) return;
+    var keys = ['height','width','depth','innerHeight','innerWidth','innerDepth','dimensions','internalDimensions','weight','volume','resistance','customMeasurements','customSpecifications'];
+    var drafts = values.models.map(function (model) {
+      var draft = {};
+      if (!model || typeof model !== 'object') return draft;
+      keys.forEach(function (key) { if (Object.prototype.hasOwnProperty.call(model, key)) draft[key] = model[key]; });
+      return draft;
+    });
+    // Resend during the existing draft-sync cycle so late hydration and iframe
+    // reloads cannot lose edits. The React receiver deduplicates identical data.
+    doc.defaultView.dispatchEvent(new doc.defaultView.CustomEvent('tetraedar:model-specification-draft', { detail: drafts }));
   };
 
   ProductPreview.prototype.targets = function (field) {
@@ -646,6 +662,24 @@
     });
     if (modelIndex < 0) return null;
     var model = models[modelIndex] || {};
+    // Resolve technical inputs by their actual field labels, not by their
+    // numeric values (different dimensions frequently have identical values).
+    var language = window.TETRAEDAR_CMS_LANGUAGE === 'en' ? 'en' : 'bg';
+    var config = window.TETRAEDAR_CMS_CONFIG && window.TETRAEDAR_CMS_CONFIG[language];
+    var product = config && config.collections.find(function (c) { return c.name === 'products'; });
+    var schema = product && product.fields.find(function (f) { return f.name === 'models'; });
+    var technical = ['height','width','depth','innerHeight','innerWidth','innerDepth','weight','volume','resistance','customMeasurements','customSpecifications'];
+    function normalize(text) { return String(text || '').replace(/\s*\(optional\)\s*/ig,'').replace(/\s*\*$/,'').replace(/\s+/g,' ').trim().toLowerCase(); }
+    for (var holder = control; holder && holder !== modelItem; holder = holder.parentElement) {
+      var fieldName = holder.getAttribute && holder.getAttribute('data-field-name');
+      if (technical.indexOf(fieldName) >= 0) return {index:modelIndex,item:modelItem,field:fieldName,blockIndex:-1,part:''};
+      if (!schema || !holder.matches || !holder.matches('[aria-label$=" field"]')) continue;
+      var labels = Array.from(holder.querySelectorAll('label,[class*="FieldLabel"],[class*="fieldLabel"]')).filter(function (label) { return label.closest('[aria-label$=" field"]') === holder; });
+      var match = schema.fields.find(function (f) {
+        return technical.indexOf(f.name) >= 0 && labels.some(function (label) { return normalize(label.textContent) === normalize(f.label); });
+      });
+      if (match) return {index:modelIndex,item:modelItem,field:match.name,blockIndex:-1,part:''};
+    }
     var field = control.closest('[aria-label$=" field"]');
     var fieldLabel = field && field.getAttribute('aria-label');
     var value = typeof control.value === 'string' ? control.value.trim() : '';
@@ -731,6 +765,22 @@
       wrapper.appendChild(node);
     });
     root.replaceChildren(wrapper);
+  };
+
+  ProductPreview.prototype.onInput = function (event) {
+    var field = this.findField(event.target);
+    if (field !== 'models') {
+      HomepagePreview.prototype.onInput.call(this, event);
+      return;
+    }
+    // A nested model input is not the whole models array. Keep Decap's
+    // structured draft intact and let the existing sync cycle read it.
+    this.activeField = field;
+    var context = this.activeModel;
+    if (context) this.selectModel(context.index);
+    var self = this;
+    setTimeout(function () { self.sync(); }, 0);
+    setTimeout(function () { self.sync(); }, 150);
   };
 
   ProductPreview.prototype.findField = function (target) {
@@ -827,6 +877,7 @@
       function markModel() {
         var doc = self.document();
         if (!doc || self.activeModel !== context) return;
+        self.applySpecificationDraft(self.values());
         self.applyModelDraft(self.values());
         doc.querySelectorAll('[data-cms-preview-highlight]').forEach(function (node) {
           node.style.outline='';node.style.outlineOffset='';node.removeAttribute('data-cms-preview-highlight');
@@ -839,9 +890,19 @@
           var block = root.querySelector('[data-cms-model-block="' + context.blockIndex + '"]');
           target = block && (block.querySelector('[data-cms-model-part="' + context.part + '"]') || block);
         } else if (context.field === 'description') target = root;
-        else if (context.field === 'name') target = section.querySelector('.mt-7.grid h3');
+        else if (context.field === 'name') target = section.querySelector('[data-cms-model-heading] h3') || section.querySelector('.mt-7.grid h3');
         else if (context.field === 'image') target = section.querySelector('.mt-7.grid img');
-        else if (context.field) target = section.querySelector('.mt-7.grid > div:last-child');
+        else if (context.field) {
+          var specifications = section.querySelector('[data-cms-model-specifications]');
+          if (specifications) {
+            var fields = Array.from(specifications.querySelectorAll('[data-cms-spec-field]'));
+            target = fields.find(function (node) { return node.getAttribute('data-cms-spec-field') === context.field; }) || specifications;
+            // A whole custom list may contain multiple cards. Highlight the
+            // specification region when there isn't a unique matching row.
+            if (context.field === 'customMeasurements' || context.field === 'customSpecifications') target = specifications;
+          }
+          if (!target) target = section.querySelector('.mt-7.grid > div:last-child');
+        }
         if (!target) target = section;
         target.setAttribute('data-cms-preview-highlight','1');
         target.style.outline='3px solid #3b82f6';target.style.outlineOffset='4px';
