@@ -95,3 +95,37 @@ export function measurementSpans(fits: MeasurementFit[]): MeasurementSpan[] {
   }
   return spans;
 }
+
+
+// On smaller screens, a wrapping custom card is never wider than half a
+// row. Preserve all standard cards at one-third width, including incomplete
+// rows, and keep half-width custom pairs together in source order.
+export function compactMeasurementLayout(fits: MeasurementFit[], standardCount: number): { spans: MeasurementSpan[]; rowStarts: number[] } {
+  const spans: MeasurementSpan[] = [];
+  const rowStarts: number[] = [];
+  let occupied = 0;
+
+  for (let i = 0; i < fits.length;) {
+    const wide = i >= standardCount && fits[i] !== "normal";
+    const nextWide = i + 1 >= standardCount && i + 1 < fits.length && fits[i + 1] !== "normal";
+    // Pair a short custom card with the following wide custom card when
+    // both can start a new row; never widen a standard card.
+    if (wide || (i >= standardCount && nextWide && occupied === 0)) {
+      if (occupied > 0) rowStarts.push(i);
+      spans.push(3);
+      i++;
+      if (i < fits.length) {
+        spans.push(3);
+        i++;
+        occupied = 0;
+      } else {
+        occupied = 3;
+      }
+    } else {
+      spans.push(2);
+      occupied = (occupied + 2) % 6;
+      i++;
+    }
+  }
+  return { spans, rowStarts };
+}

@@ -2,7 +2,7 @@
 
 import { useLayoutEffect, useRef, useState } from "react";
 import type { CustomMeasurement } from "@/data/products";
-import { measurementSpans, type MeasurementFit, type MeasurementSpan } from "@/data/model-measurements";
+import { compactMeasurementLayout, measurementSpans, type MeasurementFit, type MeasurementSpan } from "@/data/model-measurements";
 
 const cardClass = "min-w-0 rounded-xl bg-neutral-50 px-3 py-3";
 const spanClass = { 2: "col-span-2", 3: "col-span-3", 6: "col-span-6" } as const;
@@ -30,10 +30,11 @@ export default function MeasurementCards({
 }) {
   const rootRef = useRef<HTMLDivElement>(null);
   const probeRef = useRef<HTMLDivElement>(null);
-  const [layout, setLayout] = useState<{ signature: string; spans: MeasurementSpan[] } | null>(null);
+  const [layout, setLayout] = useState<{ signature: string; spans: MeasurementSpan[]; rowStarts: number[] } | null>(null);
   const signature = JSON.stringify([standardCount, items]);
   const hasCustom = items.length > standardCount;
   const spans = layout?.signature === signature && hasCustom ? layout.spans : [];
+  const rowStarts = layout?.signature === signature && hasCustom ? layout.rowStarts : [];
 
   useLayoutEffect(() => {
     const root = rootRef.current;
@@ -57,10 +58,15 @@ export default function MeasurementCards({
           fits[i] = half.getBoundingClientRect().height > normalHeight + 1 ? "full" : "half";
         }
       }
-      const next = measurementSpans(fits);
+      // Match the site's existing desktop breakpoint. At smaller sizes a
+      // multiline title/value/caption grows vertically, not past half width.
+      const desktop = window.matchMedia("(min-width: 1024px)").matches;
+      const next = desktop
+        ? { spans: measurementSpans(fits), rowStarts: [] }
+        : compactMeasurementLayout(fits, standardCount);
       setLayout((previous) =>
-        previous?.signature === signature && previous.spans.join(",") === next.join(",")
-          ? previous : { signature, spans: next });
+        previous?.signature === signature && previous.spans.join(",") === next.spans.join(",") && previous.rowStarts.join(",") === next.rowStarts.join(",")
+          ? previous : { signature, ...next });
     };
     measure();
     const observer = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
@@ -81,7 +87,7 @@ export default function MeasurementCards({
     <div ref={rootRef} className="relative mt-4">
       <dl className="grid grid-cols-6 gap-2" data-model-measurements="">
         {items.map((item, index) => (
-          <div key={index} data-cms-spec-field={fieldKeys?.[index]} className={`${cardClass} ${spanClass[spans[index] ?? 2]}`}>
+          <div key={index} data-cms-spec-field={fieldKeys?.[index]} className={`${cardClass} ${spanClass[spans[index] ?? 2]}${rowStarts.includes(index) ? " col-start-1" : ""}`}>
             <CardContents item={item} />
           </div>
         ))}
