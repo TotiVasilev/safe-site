@@ -73,8 +73,14 @@ export function measurementSpans(fits: MeasurementFit[]): MeasurementSpan[] {
       i += wideAt;
       continue;
     }
-    if (row[0] === "full" || row.length === 1) {
+    if (row[0] === "full") {
       spans.push(6);
+      i++;
+      continue;
+    }
+    if (row.length === 1) {
+      // A lone custom card that fits at half width must not fill the row.
+      spans.push(3);
       i++;
       continue;
     }
