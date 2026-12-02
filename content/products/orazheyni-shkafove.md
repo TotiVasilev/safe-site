@@ -1,5 +1,8 @@
 ---
+title: Оръжейни шкафове
 urlSlug: orazheyni-shkafove
+category: shkafove-za-orazhie
+order: 10
 catalogDescription: Шкафове за съхранение на оръжия и боеприпаси.
 descriptionBlocks:
   - kind: features
@@ -16,17 +19,15 @@ descriptionBlocks:
     items:
       - Допълнително заключване, цветове и защитни мерки се предлагат според
         изискванията на клиента.
-image: /products/uploads/orajeiini-skafove-4-.png
 models:
-  - customSpecifications:
-      - label: Каквото искаш
-        value: 111 g
+  - customSpecifications: []
     depth: "300"
     width: "400"
     height: "1500"
     customMeasurements:
       - label: Ширина на преграда за боеприпаси
         value: "120 "
+        caption: Вътрешен размер
     name: 5P
     innerWidth: ""
     weight: "95"
@@ -46,8 +47,7 @@ models:
       оръжие.
     innerHeight: Височина на отделението за късо оръжие 200
 slug: orazheyni-shkafove
-title: Оръжейни шкафове
-order: 10
+image: /products/uploads/orajeiini-skafove-4-.png
 images:
   - /products/uploads/orajeiini-skafove-2-.png
   - /products/uploads/orajeiini-skafove-3-.png
@@ -61,5 +61,4 @@ description: >-
   Тип 5КР който се различава от 5Р, че в горната си част има изградено допълнително отделение с отделен ключ за съхранение на късо оръжие.
 
   Тип F10HS е нов продукт за колекционери и притежатели на ценни оръжия. Огнеупорния шкаф пази Вашите скъпи оръжия, муниции, и аксесоари, докато документите, пари и други ценности се съхраняват във вградения V категория сейф тип B802. И на трите типа вратите за трислойни , подходящо оребрени и окомплектовани с касови брави с тристранно разположени заключващи щифтове. Предвидени са 2 отвора на гърба за анкериране.
-category: shkafove-za-orazhie
 ---
