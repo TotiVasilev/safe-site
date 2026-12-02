@@ -45,6 +45,9 @@ models:
       - label: Ширина на преграда за боеприпаси
         value: "120"
         caption: Вътрешен размер
+      - label: ggggg
+        value: g
+        caption: gggg
     name: 5PK
     innerDepth: ""
     innerWidth: ""
