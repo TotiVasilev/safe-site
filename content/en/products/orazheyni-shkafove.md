@@ -40,6 +40,13 @@ models:
     weight: "115"
     description: Model 5PK differs from the 5P model by incorporating an additional,
       separately lockable upper compartment for handgun storage.
+    customMeasurements:
+      - label: Handgun compartment height
+        value: "200"
+        caption: Internal dimension
+      - label: Ammunition compartment width
+        value: "120"
+        caption: Internal dimension
 slug: orazheyni-shkafove
 image: /products/uploads/orajeiini-skafove-4-.png
 images:
