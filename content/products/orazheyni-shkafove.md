@@ -38,14 +38,21 @@ models:
   - depth: "300"
     width: "400"
     height: "1600"
+    customMeasurements:
+      - label: Височина на отделението за късо оръжие
+        value: "200"
+        caption: Вътрешен размер
+      - label: Ширина на преграда за боеприпаси
+        value: "120"
+        caption: Вътрешен размер
     name: 5PK
     innerDepth: ""
-    innerWidth: Ширина на преграда за боеприпаси 120
+    innerWidth: ""
     weight: "115"
     description: Тип 5КР се различава от 5Р по това, че в горната си част има
       изградено допълнително отделение с отделен ключ за съхранение на късо
       оръжие.
-    innerHeight: Височина на отделението за късо оръжие 200
+    innerHeight: ""
 slug: orazheyni-shkafove
 image: /products/uploads/orajeiini-skafove-4-.png
 images:
